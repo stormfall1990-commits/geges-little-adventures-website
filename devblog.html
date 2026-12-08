@@ -90,7 +90,75 @@
     <main class="devblog-seite">
         <section class="devblog-kopf"><p class="bereich-label">Entwicklungstagebuch</p><h2>Dev Blog</h2><p>Begleite die Entwicklung von Gege's Little Adventures. Wähle einen Beitrag, um ihn zu öffnen.</p></section>
 
-                <details class="devblog-beitrag" id="devlog-04">
+                <details class="devblog-beitrag" id="devlog-05">
+<summary><div class="dev-meta"><span>Dev Blog #5</span><span>24. September 2026 · Entwicklungsrückblick</span></div><h3>Die Welt wächst: Unser erster Dungeon</h3></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Nachdem unsere Waldwelt den Schmelzofen glücklicherweise unbeschadet überstanden hatte, wurde es langsam Zeit, über ihre bisherigen Grenzen hinauszuschauen.</p>
+<p>Wir hatten inzwischen einiges zu tun: Rohstoffe sammeln, Gegenstände herstellen und Erze verarbeiten. Doch so gemütlich unser kleiner Wald auch war, irgendwann kannte man jeden Baum persönlich. Für ein Fantasy-Abenteuer brauchten wir neue Orte, an denen es etwas zu entdecken gab.</p>
+<section class="entwicklung-vergleich"><h3>Über den Waldrand hinaus</h3>
+<p>Der erste Schritt war ganz unspektakulär: Wir vergrößerten die Fläche unserer bisherigen Spielwelt. Neben dem vertrauten Wald entstand ein neuer Abschnitt, den wir nach und nach gestalten konnten.</p>
+<p>Die zusätzlichen Flächen gaben uns Platz für neue Landschaftselemente und vor allem für die nächste Idee: einen Ort, der nicht einfach nur ein weiterer Teil des Waldes sein sollte. Wir wollten unter die Erde.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20140511.png" alt="Waldszene in Godot mit einer seitlich angefügten grünen Fläche" loading="lazy" decoding="async"><figcaption>Unsere bisherige Waldwelt bekommt einen Anbau. Platz für neue Abenteuer!</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20142902.png" alt="Erweiterte grüne Landschaft mit Bäumen, Steinen und einem kleinen See" loading="lazy" decoding="async"><figcaption>Ein Blick auf die Umgebung während der Erweiterung.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20144836.png" alt="Godot-Editor mit Wald und zusätzlicher noch freier Bodenfläche" loading="lazy" decoding="async"><figcaption>Noch viel freie Fläche – und entsprechend viel Platz für Ideen.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Ein paar Felsen und eine große Idee</h3>
+<p>Für den ersten Dungeon brauchten wir natürlich einen Eingang. Aus einfachen Felsformen entstand eine kleine Höhle mit einer Öffnung in der Mitte. Noch keine verwitterten Ruinen, keine kunstvollen Tore und keine dramatische Beleuchtung – aber ein Anfang.</p>
+<p>Wir platzierten den Eingang in der Spielwelt und überprüften, wie er aus Sicht unserer damaligen Spielfigur aussah. Anschließend beschäftigten wir uns mit der Interaktion am Eingang. Ein schönes Loch zwischen Felsen allein bringt den Spieler schließlich noch nirgendwohin.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20220012.png" alt="Höhleneingang aus einfachen grauen Felsmodellen" loading="lazy" decoding="async"><figcaption>Die erste Felsformation mit einer Öffnung als Höhleneingang.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20221808.png" alt="Frühe Spielfigur vor dem Höhleneingang mit Ressourcen-HUD" loading="lazy" decoding="async"><figcaption>Unser erster Besuch am Höhleneingang – damals noch mit der einfachen Testfigur.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20224432.png" alt="Höhlenmodell im Godot-Editor mit eingeblendeten Bearbeitungswerkzeugen" loading="lazy" decoding="async"><figcaption>Weitere Arbeiten am Eingang und an seiner technischen Einbindung.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Unser erster Dungeon</h3>
+<p>Im Inneren erwartete uns eine eigene Szene. Der Dungeon war zunächst ein einfacher Raum mit Wänden, Boden und einem Ausgang. Optisch war er noch weit von dem entfernt, was wir uns langfristig unter einem Fantasy-Dungeon vorstellten.</p>
+<p>Aber zum ersten Mal konnten wir einen eigenständigen Bereich außerhalb unserer bisherigen Waldwelt betreten. Und ja, die Beleuchtung war ausgesprochen sparsam. Wer nach einer besonders düsteren Atmosphäre gesucht hat, war hier schon bestens aufgehoben.</p>
+<p>Bei diesem Prototyp ging es vor allem darum, den Szenenwechsel und die grundlegenden Interaktionen zum Laufen zu bringen. Gegner, Rätsel und aufwendig gestaltete Räume waren noch Zukunftsmusik.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20233932.png" alt="Einfacher rechteckiger Dungeonraum im Godot-Editor" loading="lazy" decoding="async"><figcaption>Der Aufbau des ersten separaten Innenraums.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20224006.png" alt="Dunkler Dungeon mit der frühen Testfigur im laufenden Godot-Spiel" loading="lazy" decoding="async"><figcaption>Unser erster Test im Dungeon: begehbar, aber noch sehr dunkel.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Was passiert eigentlich mit unserem Inventar?</h3>
+<p>Einen Höhleneingang zu bauen und einen neuen Spielbereich zu erstellen, war allerdings nur die halbe Herausforderung.</p>
+<p>Denn plötzlich standen wir vor einer ganz anderen Frage: Was passiert mit all den Dingen, die unser Spieler bereits gesammelt hat, wenn er die Waldwelt verlässt und den Dungeon betritt?</p>
+<p>Es wäre schließlich ziemlich ärgerlich, nach einem ausgiebigen Sammelausflug eine Höhle zu betreten und festzustellen, dass das gesamte Inventar draußen geblieben ist.</p>
+<p>Und noch ärgerlicher wäre es, im Dungeon fleißig Rohstoffe zu sammeln, nur um sie beim Verlassen wieder zu verlieren.</p>
+<p><strong>Also ging es zurück an den Code.</strong></p>
+<p>Wir mussten einige unserer bisherigen Systeme überarbeiten und genau festlegen, welche Informationen gespeichert, beim Szenenwechsel übernommen und anschließend wiederhergestellt werden sollten.</p>
+<p>Dabei war es besonders wichtig, dass die Übertragung in beide Richtungen funktionierte – von der Waldwelt in den Dungeon und vom Dungeon zurück in die Waldwelt.</p>
+<p>Unser Spieler sollte schließlich nur seine Umgebung wechseln – und nicht bei jedem Höhlenbesuch ein neues Leben ohne jeglichen Besitz beginnen.</p>
+<p>Was für den Spieler später wie ein ganz normaler Gebietswechsel aussehen sollte, erforderte im Hintergrund einiges an Arbeit.</p>
+<p>Damit hatten wir einen weiteren wichtigen Grundstein für unsere zukünftige Spielwelt gelegt. Schließlich sollte es langfristig nicht bei einer einzigen Höhle bleiben.</p>
+<p>Dabei ging es um den Erhalt der aktuellen Spielstandsdaten zwischen den Szenen, noch nicht um ein vollständiges Speicher- und Ladesystem für das gesamte Spiel.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>Auch unter der Erde gibt es etwas zu sammeln</h3>
+<p>Natürlich sollte unser Dungeon nicht nur aus einem leeren Raum bestehen. Deshalb bekam auch die Höhle eine interaktive Steinressource. Wie in der Waldwelt wurde über die Taste E gesammelt und der Rohstoff direkt dem Bestand hinzugefügt.</p>
+<p>Die folgenden Aufnahmen entstanden am 8. Dezember 2026 beim erneuten Start unseres alten Godot-Projekts. Deshalb ist darauf bereits Gege V1 zu sehen, der erst in einem späteren Entwicklungsschritt eingeführt wurde.</p>
+<p>Der Vergleich zeigt, dass sich der Steinbestand beim Sammeln von null auf zwei erhöhte. Kein spektakulärer Schatz, aber für unseren ersten Dungeon ein erfreuliches Ergebnis.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-12-08%20141432.png" alt="Gege V1 vor dem Höhleneingang im alten Godot-Projekt" loading="lazy" decoding="async"><figcaption>Rückblickende Aufnahme vom 8. Dezember: Gege V1 vor der ersten Höhle.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-12-08%20141457.png" alt="Gege V1 im dunklen Dungeon mit Steinbestand null" loading="lazy" decoding="async"><figcaption>Vor dem Sammeln: Der Steinbestand steht noch auf null. Rückblickende Aufnahme.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-12-08%20141510.png" alt="Gege V1 neben einem Stein mit Steinbestand zwei im HUD" loading="lazy" decoding="async"><figcaption>Nach dem Sammeln: Zwei Steine befinden sich im Bestand. Rückblickende Aufnahme.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Zurück ans Tageslicht</h3>
+<p>Wer eine Höhle betritt, möchte sie irgendwann auch wieder verlassen können. Dafür entstand eine weitere Interaktion, die uns zurück in die Waldwelt führen sollte.</p>
+<p>Die Taste E übernahm also wieder einmal eine wichtige Aufgabe. Unser Spieler konnte den Ausgang benutzen, und die beim Gebietswechsel zu erhaltenden Daten mussten auch auf dem Rückweg berücksichtigt werden.</p>
+<p>Ein Eingang, ein eigener Innenraum und ein Ausgang – damit hatten wir die grundlegenden Bausteine für weitere miteinander verbundene Spielbereiche.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-09-24%20233950.png" alt="Ausgang des ersten Dungeons mit eingeblendeter Interaktion" loading="lazy" decoding="async"><figcaption>Die Interaktion am Höhlenausgang während der ursprünglichen Entwicklung.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/05/Screenshot%202026-12-08%20141526.png" alt="Gege V1 am Ausgang mit Hinweis E Höhle verlassen und zwei Steinen im HUD" loading="lazy" decoding="async"><figcaption>Zurück ans Tageslicht: Der Ausgang ist erreichbar und der gesammelte Steinbestand bleibt bis hierhin sichtbar. Rückblickende Aufnahme.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Eine Welt ohne feste Grenzen</h3>
+<p>Unser erster Dungeon war klein und optisch noch sehr schlicht. Trotzdem bedeutete er für die Entwicklung von Gege’s Little Adventures einen großen Schritt. Wir konnten die bisherige Spielwelt erweitern und einen eigenen Bereich mit Interaktionen und Ressourcen anbinden.</p>
+<p>Langfristig sollen solche Orte ganz unterschiedliche Abenteuer bieten: versteckte Höhlen, Ruinen, größere Dungeons und besondere Herausforderungen. Die ersten Erfahrungen mit Szenenwechseln und gemeinsam genutzten Spielstandsdaten bilden dafür eine wichtige Grundlage.</p>
+<p>Und während wir bereits über neue Orte nachdachten, wartete in unserer Waldwelt noch eine andere Aufgabe. Wir hatten Werkzeuge, einen Schmelzofen und die ersten Barren. Was fehlte, war eine Möglichkeit, aus Metall eine richtige Waffe zu machen.</p>
+<p><strong>Im nächsten Dev Blog: Unser erster Amboss und die Entstehung eines eigenen Schwertes.</strong></p>
+</section>
+</div>
+</details>
+
+<details class="devblog-beitrag" id="devlog-04">
 <summary><div class="dev-meta"><span>Dev Blog #4</span><span>16.–26. September 2026 · Entwicklungsrückblick</span></div><h3>Feuer, Erz und die ersten Schmelzrezepte</h3></summary>
 <div class="devblog-inhalt">
 <p class="devblog-einleitung">Holz und Stein waren inzwischen nicht mehr genug. Wir wollten Metall. Und dafür brauchten wir Feuer – möglichst kontrolliertes Feuer. Schließlich wollten wir eine Schmiede bauen und nicht unsere mühsam erstellte Waldwelt niederbrennen.</p>
