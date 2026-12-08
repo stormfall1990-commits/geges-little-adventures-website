@@ -90,7 +90,53 @@
     <main class="devblog-seite">
         <section class="devblog-kopf"><p class="bereich-label">Entwicklungstagebuch</p><h2>Dev Blog</h2><p>Begleite die Entwicklung von Gege's Little Adventures. Wähle einen Beitrag, um ihn zu öffnen.</p></section>
 
-                <details class="devblog-beitrag" id="devlog-02" open>
+                <details class="devblog-beitrag" id="devlog-03" open>
+<summary><div class="dev-meta"><span>Dev Blog #3</span><span>12.–16. September 2026 · Entwicklungsrückblick</span></div><h3>Die ersten Schritte zum Crafting</h3></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Nachdem das Sammeln und die ersten Quests funktionierten, wollten wir aus unseren Rohstoffen endlich etwas machen. Und ganz nebenbei bekam unsere Waldwelt ihren ersten kleinen stacheligen Bewohner.</p>
+<section class="entwicklung-vergleich"><h3>Das Inventar bekommt ein Gesicht</h3>
+<p>Im letzten Beitrag hatten wir bereits ein erstes Inventar aufgebaut. Jetzt sollten die Gegenstände auch optisch voneinander zu unterscheiden sein. Ein Trank, ein Ring und eine Axt dienten als erste Testgegenstände für die Darstellung.</p>
+<p>Wie groß sollte ein Gegenstandssymbol sein? Nun ja: Beim ersten Versuch nahm die Axt samt Ring gefühlt das halbe Spielfenster ein. Nach der Anpassung passten die Symbole endlich in ihre vorgesehenen Plätze.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-12%20200400.png" alt="Inventaroberfläche mit mehreren Slots im Godot-Editor" loading="lazy" decoding="async"><figcaption>Die Inventarplätze werden vorbereitet.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-12%20225503.png" alt="Überdimensionierte Gegenstandssymbole im Spiel" loading="lazy" decoding="async"><figcaption>Ein kleiner Größenunterschied – die Symbole müssen noch etwas schrumpfen.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-12%20225657.png" alt="Inventar mit Trank, Ring und Axt" loading="lazy" decoding="async"><figcaption>Jetzt passen die Gegenstände in die Slots.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>Ein stacheliger Waldbewohner</h3>
+<p>Zwischen all den technischen Arbeiten wollten wir auch etwas Leben in die Waldwelt bringen. Aus einfachen Formen entstand unser kleiner Igel: zunächst Körper und Schnauze, danach Augen, Beine und natürlich die Stacheln.</p>
+<p>Schließlich durfte er in unsere Waldwelt einziehen. Er war zunächst ein gestalterischer Bestandteil der Umgebung – ein kleiner Bewohner, der zeigt, wie die Welt später einmal wirken könnte.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-13%20001720.png" alt="Erste Formen des Igelmodells" loading="lazy" decoding="async"><figcaption>Der Igel beginnt mit wenigen einfachen Formen.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-13%20142259.png" alt="Igelmodell mit Stacheln im Editor" loading="lazy" decoding="async"><figcaption>Die Stacheln kommen hinzu.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-13%20160825.png" alt="Fertiger stilisierter Igel" loading="lazy" decoding="async"><figcaption>Unser kleiner Waldbewohner bekommt sein Gesicht.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-13%20161427.png" alt="Igel neben der Spielfigur in der Waldwelt" loading="lazy" decoding="async"><figcaption>Der erste Ausflug in die Spielwelt.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>Eine Werkbank für unsere ersten Werkzeuge</h3>
+<p>Bis dahin hatten Holz und Stein vor allem für die erste Sammelquest eine Bedeutung. Jetzt wollten wir daraus etwas herstellen. Dafür entstand eine eigene Werkbank, zunächst als einfaches 3D-Modell und anschließend als Objekt in der Waldwelt.</p>
+<p>Auch die Benutzeroberfläche bekam ein neues Fenster. Das erste Rezept war überschaubar: Drei Holz und zwei Stein für eine Axt. Dazu kamen die Schaltflächen zum Herstellen und Schließen. Damit hatten wir einen ersten konkreten Ansatz für unser Craftingsystem.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-13%20231530.png" alt="Werkbankmodell während der Erstellung" loading="lazy" decoding="async"><figcaption>Die Werkbank nimmt Gestalt an.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-13%20235829.png" alt="Werkbank in der Waldszene" loading="lazy" decoding="async"><figcaption>Die neue Craftingstation findet ihren Platz.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-15%20221139.png" alt="Werkbank-Menü mit Axtrezept und Herstellungsschaltfläche" loading="lazy" decoding="async"><figcaption>Das erste Werkzeugrezept: 3 Holz + 2 Stein.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>Holz ist nicht gleich Holz</h3>
+<p>Mit der Axt konnten wir die Ressourcenmechanik erweitern. Neben dem bisherigen Holz kam Hartholz als eigene Ressource hinzu. Damit entstand erstmals die Idee, bessere Werkzeuge als Voraussetzung für weitere Materialien zu nutzen.</p>
+<p>Das Sammeln war zu diesem Zeitpunkt noch bewusst einfach: Mit der Taste E wurde eine Ressource gesammelt und der Ertrag direkt ins Inventar übernommen. Die Ressourcen selbst reagierten mit Animationen; eine eigene Abbauanimation der Spielfigur gab es noch nicht.</p>
+<p>Auch bei den Mengenanzeigen musste nachgebessert werden: Die Zahl sollte schließlich beim Holz stehen und nicht bei der Axt. Fünf Äxte für einen einzigen kleinen Baum wären dann doch etwas übertrieben gewesen.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-16%20001311.png" alt="Spielfigur vor einem Hartholzbaum mit Interaktionshinweis" loading="lazy" decoding="async"><figcaption>Ein neuer Baum für die nächste Rohstoffstufe.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-16%20183540.png" alt="Inventartest mit Axt und Holzsymbol" loading="lazy" decoding="async"><figcaption>Die Mengenanzeige ist noch nicht richtig zugeordnet.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-16%20184721.png" alt="Inventar mit Axt und fünf Einheiten Hartholz" loading="lazy" decoding="async"><figcaption>Die korrigierte Mengenanzeige für Hartholz.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>Aus Sammeln wird Crafting</h3>
+<p>Zum Ende dieser Entwicklungsphase konnten wir bereits eine weitere Werkzeugherstellung testen: Im Inventar erschien neben der Axt auch eine Spitzhacke. Aus einzelnen Rohstoffen, Rezepten und Werkzeugen wurde langsam eine zusammenhängende Fortschrittskette.</p>
+<p>Damit war der nächste Schritt naheliegend: Wenn wir schon eine Spitzhacke herstellen können, brauchen wir natürlich auch etwas, das wir damit abbauen können. Im nächsten DevBlog widmen wir uns den Erzen, dem Schmelzofen und den ersten Schmelzrezepten.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/03/Screenshot%202026-09-16%20224505.png" alt="Inventar mit Axt, Holz und Spitzhacke an der Werkbank" loading="lazy" decoding="async"><figcaption>Die Spitzhacke ist hergestellt – der nächste Schritt kann kommen.</figcaption></figure>
+</div></section>
+</div>
+</details>
+<details class="devblog-beitrag" id="devlog-02">
 <summary><div class="dev-meta">
                 <span>Dev Blog #2</span>
                 <span>Oktober 2026</span>
