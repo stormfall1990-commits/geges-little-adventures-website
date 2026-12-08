@@ -90,7 +90,63 @@
     <main class="devblog-seite">
         <section class="devblog-kopf"><p class="bereich-label">Entwicklungstagebuch</p><h2>Dev Blog</h2><p>Begleite die Entwicklung von Gege's Little Adventures. Wähle einen Beitrag, um ihn zu öffnen.</p></section>
 
-                <details class="devblog-beitrag" id="devlog-03" open>
+                <details class="devblog-beitrag" id="devlog-04">
+<summary><div class="dev-meta"><span>Dev Blog #4</span><span>16.–26. September 2026 · Entwicklungsrückblick</span></div><h3>Feuer, Erz und die ersten Schmelzrezepte</h3></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Holz und Stein waren inzwischen nicht mehr genug. Wir wollten Metall. Und dafür brauchten wir Feuer – möglichst kontrolliertes Feuer. Schließlich wollten wir eine Schmiede bauen und nicht unsere mühsam erstellte Waldwelt niederbrennen.</p>
+<p>Mit der Werkbank, der Axt und der Spitzhacke hatten wir im letzten Beitrag den Grundstein für unser Crafting gelegt. Nun wollten wir einen Schritt weitergehen: Aus gefundenen Rohstoffen sollten Materialien entstehen, aus denen sich später bessere Werkzeuge und Waffen herstellen lassen.</p>
+<section class="entwicklung-vergleich"><h3>Ein Stein mit ganz besonderen Flecken</h3>
+<p>Unser erster Kandidat war Kupfer. Damit sich ein Erzvorkommen vom gewöhnlichen Stein unterscheiden ließ, bekam es ein eigenes Modell: dunkles Gestein mit kupferfarbenen Einschlüssen. Schließlich sollte man beim Erkunden erkennen können, welche Rohstoffe sich in der Umgebung verstecken.</p>
+<p>Mit der Spitzhacke hatten wir bereits das passende Werkzeug vorbereitet. Das Sammeln selbst erfolgte weiterhin über die Taste E. Doch diesmal sollte der Rohstoff nicht direkt das Ende der Herstellungskette sein. Aus Erz sollte ein Barren werden.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-16%20235114.png" alt="Dunkles Kupfererzmodell mit glänzenden kupferfarbenen Einschlüssen" loading="lazy" decoding="async"><figcaption>Unser erstes Kupfererz – deutlich erkennbar zwischen gewöhnlichen Steinen.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Ein Ofen entsteht – zunächst noch ohne Feuer</h3>
+<p>Für die Verarbeitung brauchten wir eine weitere Craftingstation. Also entstand unser Schmelzofen aus einfachen geometrischen Formen: ein runder Ofenkörper, eine Öffnung an der Vorderseite und später ein kleiner Schornstein.</p>
+<p>Das Modell war bewusst schlicht gehalten. Wichtig war zunächst, dass wir eine erkennbare Station hatten, die sich später mit unserem Craftingsystem verbinden ließ. Ein Ofen ohne Feuer ist allerdings eher ein ungewöhnlicher Schrank. Das wollten wir ändern.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-21%20230354.png" alt="Erster dunkler Ofenkörper mit rechteckiger Öffnung in Godot" loading="lazy" decoding="async"><figcaption>Der erste Entwurf des Schmelzofens – noch vollkommen kalt.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Wo Rauch ist, soll auch Feuer sein</h3>
+<p>Jetzt wurde es spannend. Mit dem Partikelsystem in Godot begannen wir, den Ofen zum Leben zu erwecken. Zuerst beschäftigten wir uns mit dem Rauch: Er sollte aus dem Schornstein aufsteigen, statt einfach als unbewegliches Objekt darüber zu schweben.</p>
+<p>Dabei mussten wir unter anderem die Position des Partikeleffekts, seine Bewegung und die Darstellung der einzelnen Partikel ausprobieren. Die ersten Rauchwolken waren noch ziemlich eckig. Aber immerhin: Unser Ofen hatte endlich etwas, das sich bewegte!</p>
+<p>Anschließend kam das Feuer in der Ofenöffnung hinzu. Auch hier ging es darum, die Partikel so zu platzieren und einzustellen, dass die Flamme innerhalb des Ofens blieb. Die Waldwelt durfte erleichtert aufatmen.</p>
+<p>Am Ende hatten wir einen kleinen animierten Schmelzofen mit sichtbarer Flamme und aufsteigendem Rauch. Für unsere damalige Testwelt war das ein großer Schritt: Ein selbst erstelltes Objekt wirkte plötzlich nicht mehr statisch.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-21%20234241.png" alt="Partikeleinstellungen am Schornstein des Ofens" loading="lazy" decoding="async"><figcaption>Die ersten Arbeiten am Partikelsystem für den Rauch.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-21%20234854.png" alt="Eckige graue Rauchpartikel steigen aus dem Schornstein" loading="lazy" decoding="async"><figcaption>Die ersten Rauchwolken – noch sehr geometrisch, aber sie bewegen sich.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-22%20183302.png" alt="Schmelzofen im Godot-Editor mit ausgewähltem Partikelemitter" loading="lazy" decoding="async"><figcaption>Position und Ausrichtung des Effekts werden angepasst.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-22%20203425.png" alt="Gelb-orange Partikel in der vorderen Ofenöffnung" loading="lazy" decoding="async"><figcaption>Jetzt bekommt der Ofen auch seine ersten Flammen.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-22%20205310.png" alt="Fertiger Ofen mit orangefarbenem Feuer und grauem Rauch" loading="lazy" decoding="async"><figcaption>Feuer und Rauch vereint: Unser Schmelzofen nimmt seinen endgültigen Platz in der Testwelt ein.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Vier Metalle, vier Rezepte</h3>
+<p>Ein hübsch brennender Ofen allein würde uns allerdings noch keinen einzigen Barren liefern. Deshalb brauchte er ein eigenes Menü. Wie bei der Werkbank wollten wir sehen können, welche Materialien benötigt werden und was daraus entsteht.</p>
+<p>Zunächst legten wir eine einzelne Rezeptkarte für Kupfer an. Danach erweiterten wir die Oberfläche auf vier Rezepte: Kupfer, Eisen, Silber und Gold. Die einzelnen Karten erhielten passende Symbole, Angaben zu den benötigten Materialien und eine Schaltfläche zum Schmelzen.</p>
+<p>Die damaligen Rezeptentwürfe sahen jeweils zwei Einheiten Erz und ein Hartholz für einen Barren vor. Hartholz bekam damit eine weitere Aufgabe: Es war nicht nur eine zusätzliche Ressource, sondern auch Brennstoff für die Metallverarbeitung.</p>
+<p>Natürlich sahen zwischenzeitlich noch alle vier Rezeptkarten verdächtig nach Kupfer aus. Beim Aufbau der Oberfläche war es einfacher, zunächst eine Karte zu vervielfältigen und anschließend die Inhalte anzupassen. Viermal Kupfer wäre schließlich eine etwas eintönige Auswahl gewesen.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-23%20192040.png" alt="Erster Entwurf des Schmelzofen-Menüs mit einer Kupfer-Rezeptkarte" loading="lazy" decoding="async"><figcaption>Eine einzelne Rezeptkarte bildet die Grundlage der neuen Oberfläche.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-23%20192552.png" alt="Vier Rezeptkarten mit zunächst gleichen Kupfersymbolen" loading="lazy" decoding="async"><figcaption>Die Rezeptkarten werden vervielfältigt – die unterschiedlichen Metalle folgen.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-23%20194306.png" alt="Schmelzofen-Menü mit vier beschrifteten Rezepten für Kupfer, Eisen, Silber und Gold" loading="lazy" decoding="async"><figcaption>Die vier Rezepte erhalten ihre eigenen Bezeichnungen und nach und nach passende Symbole.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Vom Rezeptfenster zurück in die Waldwelt</h3>
+<p>Nun mussten die einzelnen Teile zusammenkommen: Rohstoffe im Inventar, ein interaktiver Ofen und die Rezeptoberfläche. Das Menü ließ sich in der Spielwelt öffnen, und wir konnten die ersten Versuche mit der Metallverarbeitung durchführen.</p>
+<p>Besonders schön war es, anschließend nicht mehr nur Erz und Holz, sondern auch Kupferbarren im Inventar zu sehen. Genau dafür hatten wir die vorherigen Systeme aufgebaut: Erkunden, sammeln, Materialien verarbeiten und daraus etwas Neues entstehen lassen.</p>
+<p>Nicht alle Metalle waren zu diesem Zeitpunkt bereits Teil einer vollständig ausgearbeiteten Spielprogression. Die vier Rezepte waren aber ein wichtiger Ausgangspunkt dafür, wie unser Crafting später funktionieren sollte.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-23%20222158.png" alt="Geöffnetes Schmelzofen-Menü in der Waldwelt mit vier Metallrezepten" loading="lazy" decoding="async"><figcaption>Die Rezeptoberfläche zum ersten Mal mitten in unserer Waldwelt.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-23%20223650.png" alt="Geöffnetes Inventar mit Werkzeugen und Kupferbarren" loading="lazy" decoding="async"><figcaption>Die ersten Ergebnisse der Metallverarbeitung erscheinen im Inventar.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-23%20232928.png" alt="Inventar mit Werkzeugen, Holz, Erz und Kupferbarren neben dem Schmelzofen" loading="lazy" decoding="async"><figcaption>Vom Rohstoff zum Barren – die verschiedenen Materialien werden gemeinsam angezeigt.</figcaption></figure>
+<figure class="vergleich-bild"><img src="images/devblog/04/Screenshot%202026-09-26%20015429.png" alt="Späterer Test der Schmelzofen-Oberfläche mit vier Rezeptkarten und Ressourcenanzeigen" loading="lazy" decoding="async"><figcaption>Ein weiterer Test der Rezeptoberfläche einige Tage später.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Unser Schmelzofen in Aktion</h3>
+<p>Auf den Bildern sieht man die einzelnen Entwicklungsschritte. Aber gerade Feuer und Rauch wirken natürlich viel besser in Bewegung. Deshalb gibt es diesmal zum ersten Mal auch ein kleines Video in unserem Entwicklungstagebuch.</p>
+<figure class="vergleich-bild"><video class="devblog-video" controls preload="none" playsinline poster="images/devblog/04/Screenshot%202026-09-22%20205310.png"><source src="images/devblog/04/Bildschirmaufnahme%202026-12-08%20141828.mp4" type="video/mp4">Dein Browser unterstützt dieses Video nicht. <a href="images/devblog/04/Bildschirmaufnahme%202026-12-08%20141828.mp4">Video öffnen</a>.</video><figcaption>Feuer und Rauch in Bewegung – eine rückblickende Aufnahme aus unserem alten Godot-Projekt vom 8. Dezember 2026.</figcaption></figure>
+<p>Unser kleiner Ofen war damit ein wichtiger Baustein für die nächsten Herstellungsmöglichkeiten. Doch während wir uns mit Erzen und Barren beschäftigten, wurde auch unsere Waldwelt langsam zu klein.</p>
+<p><strong>Im nächsten Dev Blog:</strong> Wir erweitern die Welt und wagen uns in unseren ersten Dungeon. Denn irgendwo müssen die ganzen Abenteuer schließlich stattfinden.</p>
+</section>
+</div></details>
+<details class="devblog-beitrag" id="devlog-03">
 <summary><div class="dev-meta"><span>Dev Blog #3</span><span>12.–16. September 2026 · Entwicklungsrückblick</span></div><h3>Die ersten Schritte zum Crafting</h3></summary>
 <div class="devblog-inhalt">
 <p class="devblog-einleitung">Nachdem das Sammeln und die ersten Quests funktionierten, wollten wir aus unseren Rohstoffen endlich etwas machen. Und ganz nebenbei bekam unsere Waldwelt ihren ersten kleinen stacheligen Bewohner.</p>
