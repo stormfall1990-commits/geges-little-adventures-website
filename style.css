@@ -670,3 +670,36 @@ footer a:hover {
 #galerie {
     padding: 28px;
 }
+
+}
+
+/* Dev Blog – ausklappbare Beiträge und Medien */
+.logo-link { color: inherit; text-decoration: none; }
+html { scroll-padding-top: 110px; }
+.devblog-seite { padding: 32px 0 56px; }
+.devblog-kopf { padding: 12px 0 24px; border: 0; }
+.devblog-beitrag { background: var(--hintergrund-hell); border: 1px solid var(--linie); border-radius: 14px; margin: 20px 0; overflow: hidden; }
+.devblog-beitrag summary { display: block; position: relative; cursor: pointer; padding: 24px 60px 24px 28px; list-style: none; }
+.devblog-beitrag summary::-webkit-details-marker { display:none; }
+.devblog-beitrag summary::after { content: '+'; position: absolute; right: 24px; top: 50%; transform: translateY(-50%); color: var(--gruen-hell); font-size: 2rem; }
+.devblog-beitrag[open] summary::after { content: '−'; }
+.devblog-beitrag summary:hover { background: rgba(79,125,87,.12); }
+.devblog-beitrag summary h3 { margin: 0; font-size: clamp(1.2rem, 3vw, 1.7rem); color: var(--text); }
+.devblog-beitrag summary .dev-meta { margin-bottom: 6px; }
+.devblog-inhalt { border-top: 1px solid var(--linie); padding: 28px; }
+.devblog-inhalt p, .devblog-inhalt li { color: var(--text-grau); }
+.devblog-inhalt h3 { color: var(--gruen-hell); }
+.devblog-inhalt .entwicklung-vergleich { padding: 16px 0; margin: 24px 0; }
+.devblog-inhalt .vergleich-bild img { height: auto; aspect-ratio: 16/10; object-fit: contain; background: var(--hintergrund); }
+.bild-zoom { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+:focus-visible { outline: 2px solid var(--gruen-hell); outline-offset: -3px; }
+.bild-dialog { width: min(96vw, 1200px); max-height: 95vh; padding: 16px; border: 1px solid var(--linie); border-radius: 14px; background: var(--hintergrund); color: var(--text); }
+.bild-dialog::backdrop { background: rgba(0,0,0,.87); }
+.bild-dialog button { background: var(--gruen-dunkel); color: var(--text); border: 1px solid var(--linie); border-radius: 8px; padding: 12px; cursor:pointer; font-size: 1rem; }
+.bild-schliessen { display:block; margin: 0 0 12px auto; }
+.bild-steuerung { display:grid; grid-template-columns: auto minmax(0,1fr) auto; align-items:center; gap:8px; }
+#bild-gross { width: 100%; max-height: 72vh; object-fit: contain; }
+#bild-beschriftung { text-align:center; }
+.devblog-video { display:block; width:100%; max-height:70vh; background:#000; border-radius:12px; }
+@media (max-width: 700px) { header h1 { white-space: normal; } html { scroll-padding-top: 180px; } .devblog-inhalt { padding: 18px; } .devblog-beitrag summary { padding: 18px 48px 18px 18px; } .bild-dialog { padding:8px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
