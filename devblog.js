@@ -9,18 +9,22 @@ function showImage() {
   const img = gallery[index];
   gross.src = img.currentSrc || img.src;
   gross.alt = img.alt;
-  caption.textContent = `${index+1} / ${gallery.length} – ${img.closest("figure")?.querySelector("figcaption")?.textContent.trim() || img.alt}`;
+  const figcaption = img.closest("figure")?.querySelector("figcaption");
+  const description = figcaption?.querySelector("h4")
+    ? [figcaption.querySelector("h4").textContent.trim(), figcaption.querySelector("p")?.textContent.trim()].filter(Boolean).join(" – ")
+    : figcaption?.textContent.trim();
+  caption.textContent = `${index+1} / ${gallery.length} – ${description || img.alt}`;
   prev.disabled = next.disabled = gallery.length < 2;
 }
 function move(step) { index = (index + step + gallery.length) % gallery.length; showImage(); }
 if (dialog && typeof dialog.showModal === "function") {
-  document.querySelectorAll(".devblog-beitrag figure img").forEach(img => {
+  document.querySelectorAll(".devblog-beitrag figure img, .galerie-gruppe figure img").forEach(img => {
     const button = document.createElement("button");
     button.type = "button"; button.className = "bild-zoom";
     button.setAttribute("aria-label", "Bild vergrößern: " + img.alt);
     img.before(button); button.append(img);
     button.addEventListener("click", () => {
-      gallery = Array.from(img.closest(".devblog-beitrag").querySelectorAll("figure img"));
+      gallery = Array.from(img.closest(".devblog-beitrag, .galerie-gruppe").querySelectorAll("figure img"));
       index = gallery.indexOf(img); trigger = button; showImage(); dialog.showModal();
     });
   });

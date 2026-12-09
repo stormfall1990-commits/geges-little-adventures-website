@@ -149,15 +149,8 @@ section p {
     align-items: center;
     position: relative;
 
-    background-image:
-        linear-gradient(
-            90deg,
-            rgba(15, 23, 18, 0.97) 0%,
-            rgba(15, 23, 18, 0.88) 38%,
-            rgba(15, 23, 18, 0.55) 65%,
-            rgba(15, 23, 18, 0.35) 100%
-        ),
-        url("hero-waldwelt.png");
+    background: var(--hintergrund-hell);
+    overflow: hidden;
 
     background-size: cover;
     background-position: center;
@@ -703,3 +696,51 @@ html { scroll-padding-top: 110px; }
 .devblog-video { display:block; width:100%; max-height:70vh; background:#000; border-radius:12px; }
 @media (max-width: 700px) { header h1 { white-space: normal; } html { scroll-padding-top: 180px; } .devblog-inhalt { padding: 18px; } .devblog-beitrag summary { padding: 18px 48px 18px 18px; } .bild-dialog { padding:8px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+
+/* Startseite – aktuelle Spielvision und Entwicklungsgalerie */
+#start { isolation: isolate; min-height: 640px; padding: 48px 4%; }
+.hero-bild { position: absolute; inset: 0 0 0 auto; width: 83%; height: 100%; object-fit: cover; object-position: center; z-index: -2; }
+#start::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, #0f1712 0%, rgba(15,23,18,.97) 16%, rgba(15,23,18,.90) 33%, rgba(15,23,18,.45) 49%, rgba(15,23,18,.09) 66%, rgba(15,23,18,.04) 100%); }
+.hero-inhalt { width: 52%; max-width: 550px; padding: 24px 0 44px; }
+#start h2 { font-size: clamp(2.6rem, 5.5vw, 4.65rem); margin: 0 0 22px; overflow-wrap: anywhere; }
+.hero-text { font-size: 1.12rem; color: var(--text); max-width: 440px; }
+.hero-buttons { gap: 12px; }
+.hero-buttons .button { padding: 12px 16px; }
+.hero-bildhinweis { position: absolute; right: 12px; bottom: 12px; margin: 0; padding: 4px 9px; font-size: .75rem; background: rgba(15,23,18,.86); border-radius: 6px; color: var(--text); }
+.spiel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.feature-icon { width: 32px; height: 32px; color: var(--gruen-hell); margin-bottom: 8px; }
+.entwicklungs-hinweis { border-top: 1px solid var(--linie); padding-top: 18px; margin: 24px 0 0; font-size: .91rem; font-style: italic; max-width: none; }
+.versions-hinweis { font-size: .88rem; font-weight: bold; color: var(--gruen-hell); }
+.text-link { color: var(--gruen-hell); text-underline-offset: 3px; }
+.galerie-gruppe + .galerie-gruppe { border-top: 1px solid var(--linie); padding-top: 28px; margin-top: 34px; }
+.galerie-gruppen-titel { font-size: 1.35rem; margin: 0 0 8px; color: var(--gruen-hell); }
+.galerie-gruppen-text { margin: 0 0 18px; font-size: .96rem; }
+.galerie-unity { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.galerie-godot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.galerie-karte { margin: 0; min-width: 0; }
+.galerie-karte .galerie-bild { aspect-ratio: 16 / 10; height: auto; object-fit: contain; background: var(--hintergrund); }
+.galerie-karte figcaption { padding: 16px; }
+.galerie-karte h4 { color: var(--gruen-hell); font-size: 1.08rem; margin: 0 0 8px; }
+.galerie-karte figcaption p { font-size: .94rem; margin: 0; }
+@media (max-width: 850px) {
+    #start { min-height: 0; display: flex; flex-direction: column; align-items: stretch; padding: 0; }
+    .hero-bild { position: static; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; z-index: auto; }
+    #start::before { display: none; }
+    .hero-inhalt { width: 100%; max-width: none; padding: 24px; }
+    #start h2 { font-size: clamp(2rem, 6vw, 3.4rem); }
+    .hero-bildhinweis { position: static; align-self: flex-start; margin: 0 24px 16px; padding: 0; background: none; color: var(--text-grau); }
+    .hero-buttons { margin-top: 20px; }
+    .hero-text { max-width: none; }
+    .galerie-godot { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+    .spiel-grid, .galerie-unity, .galerie-godot { grid-template-columns: 1fr; }
+    #start h2 { font-size: clamp(1.9rem, 8.5vw, 2.7rem); }
+    .hero-inhalt { padding: 22px; }
+    .hero-bildhinweis { margin-left: 22px; }
+    #spiel, #gege, #dev-diary, #galerie { padding: clamp(16px, 5vw, 28px); }
+    .info-karte { padding: 20px; }
+    header h1 { font-size: clamp(1.2rem, 6vw, 1.6rem); }
+    nav { gap: 10px 14px; }
+}
