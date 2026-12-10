@@ -21,7 +21,7 @@ if (dialog && typeof dialog.showModal === "function") {
   document.querySelectorAll(".galerie-gruppe figure img").forEach(img => {
     const button = document.createElement("button");
     button.type = "button"; button.className = "bild-zoom";
-    button.setAttribute("aria-label", "Bild vergrößern: " + img.alt);
+    button.setAttribute("aria-label", (document.documentElement.lang === "en" ? "Enlarge image: " : "Bild vergrößern: ") + img.alt);
     img.before(button); button.append(img);
     button.addEventListener("click", () => {
       gallery = Array.from(img.closest(".galerie-gruppe").querySelectorAll("figure img"));

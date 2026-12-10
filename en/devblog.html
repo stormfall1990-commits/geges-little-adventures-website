@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dev Blog | Gege's Little Adventures</title>
+<link href="../style.css" rel="stylesheet"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://gegeslittleadventures.de/en/devblog.html" rel="canonical"/>
+<link href="https://gegeslittleadventures.de/devblog.html" hreflang="de" rel="alternate"/>
+<link href="https://gegeslittleadventures.de/en/devblog.html" hreflang="en" rel="alternate"/>
+<link href="https://gegeslittleadventures.de/devblog.html" hreflang="x-default" rel="alternate"/>
+<meta content="Development reports for Gege's Little Adventures: our first woodland world, inventory, crafting, dungeon and character development, with images and videos." name="description"/>
+<!-- Vorschau beim Teilen auf Social Media -->
+<meta content="website" property="og:type"/>
+<meta content="en_GB" property="og:locale"/><meta content="de_DE" property="og:locale:alternate"/>
+<meta content="Gege's Little Adventures" property="og:site_name"/>
+<meta content="Dev Blog | Gege's Little Adventures" property="og:title"/>
+<meta content="Follow the development of Gege's Little Adventures – from our first Godot scenes to a growing fantasy world." property="og:description"/>
+<meta content="https://gegeslittleadventures.de/en/devblog.html" property="og:url"/>
+<meta content="https://gegeslittleadventures.de/images/hero/social_preview-unity.png" property="og:image"/>
+<meta content="Gege wielding two swords by a lake in an early Unity game world" property="og:image:alt"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Gege wielding two swords by a lake in an early Unity game world" name="twitter:image:alt"/>
+<meta content="Dev Blog | Gege's Little Adventures" name="twitter:title"/>
+<meta content="Development reports for Gege's Little Adventures: our first woodland world, inventory, crafting, dungeon and character development, with images and videos." name="twitter:description"/>
+<meta content="https://gegeslittleadventures.de/images/hero/social_preview-unity.png" name="twitter:image"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#blog",
+      "url": "https://gegeslittleadventures.de/en/devblog.html",
+      "name": "Dev Blog | Gege's Little Adventures",
+      "description": "Development retrospectives for Gege’s Little Adventures, with images and videos.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/#website"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "blogPost": [
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-07"
+        },
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-06"
+        },
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-05"
+        },
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-04"
+        },
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-03"
+        },
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-02"
+        },
+        {
+          "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-01"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-07",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-07",
+      "headline": "Gege Comes to Life",
+      "description": "By now we had a growing game world, various resources, several crafting stations and even our very own sword. What we were still missing, however, was a proper hero who could wield that sword with a little more dignity than our existing test character.",
+      "image": "https://gegeslittleadventures.de/images/devblog/07/Screenshot%202026-09-27%20151159.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09/2026-10"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-06",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-06",
+      "headline": "From Raw Materials to Our Very Own Weapon",
+      "description": "By now we could gather wood and stone, craft tools, smelt ores and even explore our first dungeon.",
+      "image": "https://gegeslittleadventures.de/images/devblog/06/Screenshot%202026-09-26%20212613.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-05",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-05",
+      "headline": "The World Grows: Our First Dungeon",
+      "description": "Fortunately, our woodland world had survived the smelting furnace unscathed, so it was about time to look beyond its existing boundaries.",
+      "image": "https://gegeslittleadventures.de/images/devblog/05/Screenshot%202026-09-24%20140511.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-04",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-04",
+      "headline": "Fire, Ore and Our First Smelting Recipes",
+      "description": "Wood and stone were no longer enough. We wanted metal. And for that, we needed fire – preferably controlled fire. After all, we wanted to build a forge, not burn down the woodland world we had so painstakingly created.",
+      "image": "https://gegeslittleadventures.de/images/devblog/04/Screenshot%202026-09-16%20235114.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-03",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-03",
+      "headline": "Our First Steps into Crafting",
+      "description": "Now that gathering and our first quests worked, we finally wanted to make something from our resources. And along the way, our woodland world gained its first little prickly resident.",
+      "image": "https://gegeslittleadventures.de/images/devblog/03/Screenshot%202026-09-12%20200400.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-02",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-02",
+      "headline": "Gathering, Inventory and Our First Quests",
+      "description": "Once our first little woodland world had taken shape and we could finally wander around it, the next question came rather quickly: what exactly does one do in this forest?",
+      "image": "https://gegeslittleadventures.de/images/devblog/02/erste_schritte.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://gegeslittleadventures.de/en/devblog.html#devlog-01",
+      "url": "https://gegeslittleadventures.de/en/devblog.html#devlog-01",
+      "headline": "From an Empty Project to Our First Woodland World",
+      "description": "How a simple Godot test scene gradually became the foundation of Gege's Little Adventures.",
+      "image": "https://gegeslittleadventures.de/images/devblog/01/anfang.png",
+      "isPartOf": {
+        "@id": "https://gegeslittleadventures.de/en/devblog.html#blog"
+      },
+      "about": {
+        "@id": "https://gegeslittleadventures.de/#game"
+      },
+      "inLanguage": "en",
+      "temporalCoverage": "2026-09"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+<p class="site-brand">
+<a class="logo-link" href="./">
+                Gege's Little Adventures
+            </a>
+</p>
+<nav>
+<a href="./">Home</a>
+<a href="./#spiel">The Game</a>
+<a href="./#gege">Gege</a>
+<a href="devblog.html">Dev Blog</a>
+<a href="./#galerie">Gallery</a>
+<span aria-label="Choose language" class="language-switch" role="group"><a aria-label="Deutsch" data-blog-language-link="" href="../devblog.html" hreflang="de" lang="de">DE</a><span aria-hidden="true">|</span><span aria-current="true" class="language-current" lang="en">EN</span></span></nav>
+</header>
+<main class="devblog-seite">
+<section class="devblog-kopf"><p class="bereich-label">Development Diary</p><h1>Dev Blog</h1><p>Follow the development of Gege's Little Adventures. Choose a post to open it. These retrospectives document the original periods of development and are arranged by post number.</p></section>
+<details class="devblog-beitrag" id="devlog-07">
+<summary><div class="dev-meta"><span>Dev Blog #7</span><span>September–October 2026 · Development retrospective</span></div><h2>Gege Comes to Life</h2></summary>
+<div class="devblog-inhalt">
+<section class="entwicklung-vergleich"><h3>Make our own character? Surely we can manage that!</h3>
+<p>By now we had a growing game world, various resources, several crafting stations and even our very own sword. What we were still missing, however, was a proper hero who could wield that sword with a little more dignity than our existing test character.</p>
+<p>Having already modelled various items, tools, a workbench, a smelting furnace and even our own sword, we felt ready for the next challenge.</p>
+<p>Making our very own character.</p>
+<p>What could possibly go wrong?</p>
+<p>The answer: an astonishing amount.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="The first basic shape of our hand-modelled head – still without a face." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-09-27%20151159.png"/><figcaption>The first basic shape of our hand-modelled head – still without a face.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>Somewhere between our imagination and a horror game villain</h3>
+<p>Suddenly we were dealing with facial shapes, body proportions, clothing and countless little details. What had looked like an adorable fantasy character in our imagination took a somewhat different turn on the screen.</p>
+<p>Put it this way: our first attempt might not have been terribly well suited to the role of main character. As the final boss of a particularly creepy dungeon, though, it certainly had potential. Preferably one lurking around a corner, waiting for the player.</p>
+<p>We had meant to make a fantasy adventure. Apparently, somewhere along the way we had accidentally changed genres.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Eyes and a mouth have been added; the wireframe reveals the structure of the model." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-09-28%20191611.png"/><figcaption>Eyes and a mouth have been added; the wireframe reveals the structure of the model.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Further work on the face of our first character model." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-01%20233037.png"/><figcaption>Further work on the face of our first character model.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>The art of character creation</h3>
+<p>Joking aside, this attempt taught us one thing above all: just how incredibly demanding it is to create good 3D characters.</p>
+<p>Ever since, I have admired the work of the many talented artists who create beautiful characters with patience, creativity and craftsmanship. Each of these models represents far more work than a player might realise at first glance.</p>
+<p>Being a game developer does not mean having to master every discipline equally. My passion lies above all in shaping game worlds, developing gameplay mechanics and bringing all those systems together.</p>
+<p>That is why we decided to make greater use of professionally created assets as development continued, choosing, adapting and integrating them into our world in keeping with our own vision.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>Why we value the work of other artists so much</h3>
+<p>Our own attempts not only brought us a generous helping of despair, but also changed the way we see the work of other artists.</p>
+<p>Anyone who has tried to model a cute fantasy character and instead created a potential main villain for a horror game will look at professionally designed characters with entirely different eyes afterwards.</p>
+<p>Behind these models lie creativity, experience, patience and an extraordinary amount of craftsmanship.</p>
+<p>At a time when artificial intelligence is opening up ever more possibilities, it is particularly important to us to consciously value human creativity.</p>
+<p>That is why, when choosing our assets, we place particular emphasis on models designed by the artists themselves. We deliberately wish to avoid AI-generated 3D assets from online generators of that kind.</p>
+<p>AI is a valuable source of support in developing our game. However, we specifically want to recognise and celebrate the individual artistic work of the people whose models enrich our world.</p>
+<p>We also want to be transparent: we assess information about how each asset was made individually. Where AI has been used as a supporting tool, we want to explain that in context; where information is missing, we will not make unsupported claims.</p>
+<p>As a solo developer, I particularly appreciate the work of these artists. Their models enable me to realise ideas that would otherwise take me many additional years to create entirely on my own.</p>
+<p>Using assets does not mean being less creative to me. Rather, it allows me to apply my creativity where my own strengths and passions lie: shaping our fantasy world and developing its gameplay mechanics.</p>
+<p>For us, that also means introducing the artists, drawing attention to their work and giving them a special place on our website.</p>
+<p>Without all these talented people, our vision for Gege’s Little Adventures would be considerably more difficult to bring to life in this form.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>Gege finally gets a face</h3>
+<p>And it was precisely that decision which eventually led us to our first proper Gege.</p>
+<p>With the Assassin character by DownRainDC3D, we found a model much closer to our idea of a little fantasy adventurer. A heartfelt thank you to the creator for their work!</p>
+<p>Now we needed to import the model into our Godot project, find the right place for it in the game world and replace our previous player character with Gege. A technical test figure had finally become a hero with a personality of his own.</p>
+<p>Seeing him in our very own world for the first time was a truly special moment.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Gege V1 after being imported into the editor, with his two weapons." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-06%20182308.png"/><figcaption>Gege V1 after being imported into the editor, with his two weapons.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Another view of the imported character model with his weapons." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-09%20002404.png"/><figcaption>Another view of the imported character model with his weapons.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Gege V1 in our now much greener and more varied woodland world." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-09%20002027.png"/><figcaption>Gege V1 in our now much greener and more varied woodland world.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>Our little hero in action</h3>
+<p>A beautiful character model alone was not enough, of course. Gege needed to move, jump and wield his weapons. We worked on connecting the animations to our existing character controls.</p>
+<p>Three different attacks and a jump were an important visible step forward. The following video shows these animations in the old Godot project. It is a retrospective recording, not footage of newly developed features.</p>
+<p>After our own modelling attempt, incidentally, it was tremendously reassuring to see a character who could actually jump.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="An early test with Gege V1 in front of the still-simple castle walls." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-06%20202120.png"/><figcaption>An early test with Gege V1 in front of the still-simple castle walls.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Gege V1 in the test scene outside the entrance to the castle grounds." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-06%20212427.png"/><figcaption>Gege V1 in the test scene outside the entrance to the castle grounds.</figcaption></figure>
+</div>
+<figure class="vergleich-bild"><video class="devblog-video" controls="" playsinline="" poster="../images/devblog/07/Screenshot%202026-10-09%20002027.png" preload="none"><source src="../images/devblog/07/Bildschirmaufnahme%202026-12-08%20142002.mp4" type="video/mp4"/>Your browser does not support this video. <a href="../images/devblog/07/Bildschirmaufnahme%202026-12-08%20142002.mp4">Open video</a>.</video><figcaption>Gege V1 in action: three attack animations and a jump. Retrospective recording from 8 December 2026.</figcaption></figure>
+</section>
+<section class="entwicklung-vergleich"><h3>A castle for our growing world</h3>
+<p>Alongside our character work, the game world continued to grow. From simple geometric shapes emerged a castle design, complete with walls, towers and a courtyard.</p>
+<p>At this stage, the castle was primarily a visual prototype. It was not yet a finished quest area with its own gameplay mechanics. But it helped us imagine larger settings for our future adventures.</p>
+<p>We also continued working on the vegetation and terrain. New trees, different colours and textures changed the appearance of our woodland world. Slowly, it became clear how much could grow out of that original little test scene.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="An early test with our previous player character beside a structure." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-09-29%20234818.png"/><figcaption>An early test with our previous player character beside a structure.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="The first building elements and basic shapes for the planned castle." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-09-30%20220523.png"/><figcaption>The first building elements and basic shapes for the planned castle.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="A bird's-eye view of the castle grounds: walls, towers and courtyard." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-01%20134322.png"/><figcaption>A bird's-eye view of the castle grounds: walls, towers and courtyard.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="The front view of the castle design, with its gate and round towers." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-01%20181935.png"/><figcaption>The front view of the castle design, with its gate and round towers.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Experimenting with new tree shapes and vegetation in the woodland world." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-05%20190923.png"/><figcaption>Experimenting with new tree shapes and vegetation in the woodland world.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="An overview of the expanded woodland world and the adjoining castle design." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-09%20154416.png"/><figcaption>An overview of the expanded woodland world and the adjoining castle design.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Working on further objects and shapes in the Godot editor." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-09%20183418.png"/><figcaption>Working on further objects and shapes in the Godot editor.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="A later test of the terrain texture in the editor." decoding="async" loading="lazy" src="../images/devblog/07/Screenshot%202026-10-10%20015852.png"/><figcaption>A later test of the terrain texture in the editor.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>A test scene became a vision</h3>
+<p>Not every challenge has to be tackled alone, and not every model has to be made by hand for the result to be something of your own.</p>
+<p>One of the loveliest things we have learnt along the way is that creativity does not end where our own abilities reach their limits.</p>
+<p>Instead, the wonderful work of other artists opens up new ways to turn our own ideas into reality.</p>
+<p>And whilst our first attempts at character creation would probably have been better suited to a horror game, they taught us something very valuable: to see the work of other artists with entirely new eyes.</p>
+<p>Looking back at our first steps today, a simple test scene has already become a little fantasy world with numerous gameplay mechanics, items of our own making, a first dungeon and a proper main character.</p>
+<p>We have experimented, learnt, laughed and occasionally discovered that our ideas were somewhat bigger than our technical abilities at the time.</p>
+<p>Yet with each new challenge, not only has our game world grown, but so has our vision of what Gege’s Little Adventures will one day become.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>A new chapter awaits</h3>
+<p>Our time in Godot was a wonderful period of learning and development. It was here that we laid the foundations for our gameplay mechanics, our first quests, the ideas for crafting and building a home, and above all, the joy of creating a world of our own.</p>
+<p>Many of those ideas are still with us. Some will be carried forward, others adapted or developed further. What we learnt during that time remains an important part of our project.</p>
+<p>And that vision now leads us into a new chapter of development.</p>
+<p>We say farewell to this phase with gratitude and excitement for what lies ahead, not with a sense that anything has failed. Our time in Godot was the beginning of something that continues to grow.</p>
+<p><strong>In the next Dev Blog:</strong> a new engine, the same vision – and a whole lot of heart.</p>
+</section>
+</div></details>
+<details class="devblog-beitrag" id="devlog-06">
+<summary><div class="dev-meta"><span>Dev Blog #6</span><span>September 2026 · Development retrospective</span></div><h2>From Raw Materials to Our Very Own Weapon</h2></summary>
+<div class="devblog-inhalt">
+<section class="entwicklung-vergleich"><h3>A fantasy RPG needs weapons</h3>
+<p>By now we could gather wood and stone, craft tools, smelt ores and even explore our first dungeon.</p>
+<p>What we were still missing, however, was a proper weapon.</p>
+<p>After all, we eventually wanted to make a fantasy role-playing game, not a particularly ambitious resource-gathering simulator.</p>
+<p>So we needed an anvil, a sword and, naturally, a whole host of new ideas.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>We need an anvil</h3>
+<p>Our workbench was intended for the first tools, and the furnace was supposed to turn ores into ingots. Now we wanted a dedicated station for working those metals into weapons.</p>
+<p>So we returned to modelling. An anvil gradually emerged from a simple base shape, complete with a broad base, a working surface and its characteristic horn. Finally, it received a dark metallic finish.</p>
+<p>Fortunately, the anvil did not need to walk, jump or master any facial expressions. Little did we know how much we would come to appreciate those qualities later on.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="The basic shape of the anvil emerges from simple geometric forms." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20212613.png"/><figcaption>The basic shape of the anvil emerges from simple geometric forms.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="The anvil receives its dark metallic finish." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20214207.png"/><figcaption>The anvil receives its dark metallic finish.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="The revised silhouette with its distinctive tapered horn." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20215142.png"/><figcaption>The revised silhouette with its distinctive tapered horn.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>The anvil moves into the woodland world</h3>
+<p>A lovely model alone could not craft a weapon, of course. So we imported the anvil into Godot and found it a spot next to our existing crafting stations.</p>
+<p>In the editor, we set up the scene for the new station. As with the workbench and furnace, the player should be able to interact with it and open its own menu.</p>
+<p>Our little woodland world was slowly acquiring a proper workshop. Who would have thought that a single tree could lead to so much craftsmanship?</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="The anvil stands next to the other objects in our woodland world for the first time." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20223029.png"/><figcaption>The anvil stands next to the other objects in our woodland world for the first time.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Selecting and setting up the new station in the Godot editor." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20223113.png"/><figcaption>Selecting and setting up the new station in the Godot editor.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="A look at the technical setup of the anvil scene in the editor." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20223445.png"/><figcaption>A look at the technical setup of the anvil scene in the editor.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>Our very own sword</h3>
+<p>Now we still needed the actual result of our future weapon crafting. And since we had grown rather fond of modelling our own objects, we wanted to make our first sword ourselves too.</p>
+<p>A blade, a crossguard and a grip emerged from the first simple shapes. Then we turned our attention to the finer details and embellishments. The sword was supposed to look like more than a piece of metal on a stick, after all.</p>
+<p>It was particularly exciting to see the finished model in our game world. For the first time, our existing test character looked a little bit more like an adventurer with a sword in hand.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="The first simple shapes for our sword." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-26%20225711.png"/><figcaption>The first simple shapes for our sword.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Blade, crossguard and grip now form a recognisable sword." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-27%20004517.png"/><figcaption>Blade, crossguard and grip now form a recognisable sword.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="A close-up of the details added to the blade." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-27%20004945.png"/><figcaption>A close-up of the details added to the blade.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="The finished sword model with its distinctive embellishments." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-27%20020535.png"/><figcaption>The finished sword model with its distinctive embellishments.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Our original test character with the sword in the woodland world." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-27%20031053.png"/><figcaption>Our original test character with the sword in the woodland world.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>A sword does not appear out of thin air</h3>
+<p>Once the model was finished, we turned our attention to recipes at the anvil. As with our existing stations, we did not want an item to appear at the press of a button alone; crafting should require the appropriate materials.</p>
+<p>We created a dedicated recipe interface to show the player which items could be crafted at the station and which resources were needed.</p>
+<p>The new station once again required us to connect our existing ideas for recipes and the inventory. An item in a modelling programme and an item in an inventory are two very different things, after all.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="The anvil's recipe window in the game." decoding="async" loading="lazy" src="../images/devblog/06/Screenshot%202026-09-28%20223400.png"/><figcaption>The anvil's recipe window in the game.</figcaption></figure>
+</div>
+</section>
+<section class="entwicklung-vergleich"><h3>From raw material to finished weapon</h3>
+<p>Looking back, this was what made the phase particularly rewarding: the individual ideas from our earlier posts were beginning to serve a common purpose.</p>
+<p><strong>Find resources → gather raw materials → smelt ores into ingots → craft equipment.</strong></p>
+<p>The workbench, smelting furnace and anvil were not merely three models standing next to each other. Each was intended to serve a different step in one connected crafting chain.</p>
+<p>We had laid an important foundation for our vision of progression: discovering new materials and obtaining new recipes should open up new possibilities for crafting equipment. Much of it was still a prototype, but the idea behind it was becoming ever clearer.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>A weapon in search of its hero</h3>
+<p>By now we had a growing game world, various resources, several crafting stations and even our very own sword.</p>
+<p>What we were still missing, however, was a proper hero who could wield that sword with a little more dignity than our existing test character.</p>
+<p>And so began a whole new challenge: character creation.</p>
+<p><strong>How hard could it possibly be?</strong></p>
+<p>Well… perhaps we should have asked ourselves that question before we started.</p>
+<p>But more on that in our next Dev Blog.</p>
+</section>
+</div>
+</details>
+<details class="devblog-beitrag" id="devlog-05">
+<summary><div class="dev-meta"><span>Dev Blog #5</span><span>September 2026 · Development retrospective</span></div><h2>The World Grows: Our First Dungeon</h2></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Fortunately, our woodland world had survived the smelting furnace unscathed, so it was about time to look beyond its existing boundaries.</p>
+<p>We had plenty to do by then: gather resources, craft items and process ores. Yet however cosy our little forest was, we eventually knew every tree personally. A fantasy adventure needed new places with things to discover.</p>
+<section class="entwicklung-vergleich"><h3>Beyond the edge of the forest</h3>
+<p>The first step was decidedly unremarkable: we enlarged the area of our existing game world. A new section appeared next to the familiar forest, ready for us to shape bit by bit.</p>
+<p>The extra space gave us room for new landscape features and, above all, our next idea: a place that was not simply another part of the forest. We wanted to go underground.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Woodland scene in Godot with an additional green area attached to the side" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20140511.png"/><figcaption>Our woodland world gets an extension. Room for new adventures!</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Expanded green landscape with trees, stones and a little lake" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20142902.png"/><figcaption>A look at the surroundings during the expansion.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Godot editor showing woodland and an additional empty area of terrain" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20144836.png"/><figcaption>Still plenty of empty space – and plenty of room for ideas.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>A few rocks and a big idea</h3>
+<p>Naturally, our first dungeon needed an entrance. A little cave took shape from simple rock models, with an opening in the middle. No weathered ruins, ornate gates or dramatic lighting yet – but it was a start.</p>
+<p>We placed the entrance in the game world and checked how it looked from the perspective of our player character at the time. Then we worked on the interaction at the entrance. After all, a lovely hole between some rocks does not actually take the player anywhere.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Cave entrance made from simple grey rock models" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20220012.png"/><figcaption>Our first rock formation, with an opening for the cave entrance.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Early player character outside the cave entrance with the resource HUD" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20221808.png"/><figcaption>Our first visit to the cave entrance – still with the simple test character.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Cave model in the Godot editor with editing tools visible" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20224432.png"/><figcaption>Further work on the entrance and its technical integration.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Our first dungeon</h3>
+<p>Inside, a separate scene awaited us. At first, the dungeon was a simple room with walls, a floor and an exit. Visually, it was a long way from what we ultimately imagined a fantasy dungeon to be.</p>
+<p>But for the first time, we could enter a separate area outside our woodland world. And yes, the lighting was decidedly sparse. Anyone looking for a particularly gloomy atmosphere had certainly come to the right place.</p>
+<p>This prototype was primarily about getting scene transitions and the basic interactions to work. Enemies, puzzles and elaborately designed rooms were still a thing of the future.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Simple rectangular dungeon room in the Godot editor" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20233932.png"/><figcaption>Building the first separate interior.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Dark dungeon with the early test character in the running Godot game" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20224006.png"/><figcaption>Our first test inside the dungeon: explorable, but still very dark.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>What happens to our inventory?</h3>
+<p>Building a cave entrance and creating a new playable area, however, was only half the challenge.</p>
+<p>Suddenly we faced a completely different question: what happens to everything the player has collected when they leave the woodland world and enter the dungeon?</p>
+<p>It would be rather irritating to enter a cave after a long gathering expedition, only to discover that the entire inventory had stayed outside.</p>
+<p>Even more irritating would be diligently collecting resources inside the dungeon, only to lose them again upon leaving.</p>
+<p><strong>So it was back to the code.</strong></p>
+<p>We had to revise some of our existing systems and define precisely which information should be stored, carried across scene transitions and restored afterwards.</p>
+<p>It was particularly important that the transfer worked both ways – from the woodland world into the dungeon and from the dungeon back into the woodland world.</p>
+<p>Our player was only supposed to change surroundings, after all – not start a new life without a single possession every time they visited a cave.</p>
+<p>What should eventually feel like an entirely ordinary transition between areas required quite a bit of work behind the scenes.</p>
+<p>This laid another important foundation for our future game world. After all, we did not intend to stop at a single cave.</p>
+<p>This was about preserving the current game-state data between scenes, not yet about a complete save and load system for the entire game.</p>
+</section>
+<section class="entwicklung-vergleich"><h3>There are things to gather underground too</h3>
+<p>Naturally, we did not want our dungeon to be nothing more than an empty room. So the cave also received an interactive stone resource. Just as in the woodland world, pressing E gathered the resource and added it directly to the player's supplies.</p>
+<p>The following screenshots were taken on 8 December 2026, when we revisited our old Godot project. They therefore already show Gege V1, who was introduced at a later stage of development.</p>
+<p>The comparison shows the stone count increasing from zero to two when gathering. Hardly a spectacular treasure, but a rather satisfying result for our first dungeon.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Gege V1 outside the cave entrance in the old Godot project" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-12-08%20141432.png"/><figcaption>Retrospective screenshot from 8 December: Gege V1 outside the first cave.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Gege V1 in the dark dungeon with a stone count of zero" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-12-08%20141457.png"/><figcaption>Before gathering: the stone count is still zero. Retrospective screenshot.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Gege V1 beside a stone with a stone count of two in the HUD" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-12-08%20141510.png"/><figcaption>After gathering: two stones have been added to the supplies. Retrospective screenshot.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Back into the daylight</h3>
+<p>Anyone entering a cave will eventually want to leave it again. So we created another interaction to take us back to the woodland world.</p>
+<p>Once again, the E key had an important job. Our player could use the exit, and the data that needed to persist between areas also had to be accounted for on the way back.</p>
+<p>An entrance, a separate interior and an exit – we now had the basic building blocks for more interconnected playable areas.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Exit of the first dungeon with an interaction prompt" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-09-24%20233950.png"/><figcaption>The interaction at the cave exit during the original development phase.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Gege V1 at the exit with the prompt to press E to leave the cave and two stones in the HUD" decoding="async" loading="lazy" src="../images/devblog/05/Screenshot%202026-12-08%20141526.png"/><figcaption>Back into the daylight: the exit is accessible and the collected stones are still visible at this point. Retrospective screenshot.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>A world without fixed boundaries</h3>
+<p>Our first dungeon was small and visually very simple. Nevertheless, it was a big step in the development of Gege’s Little Adventures. We could expand our existing game world and connect a separate area with its own interactions and resources.</p>
+<p>In the long run, places like these should offer all sorts of adventures: hidden caves, ruins, larger dungeons and special challenges. Our early experience with scene transitions and shared game-state data is an important foundation for that.</p>
+<p>And whilst we were already thinking about new places, another task awaited us in the woodland world. We had tools, a smelting furnace and our first ingots. What we lacked was a way to turn metal into a proper weapon.</p>
+<p><strong>In the next Dev Blog:</strong> our first anvil and the creation of our very own sword.</p>
+</section>
+</div>
+</details>
+<details class="devblog-beitrag" id="devlog-04">
+<summary><div class="dev-meta"><span>Dev Blog #4</span><span>September 2026 · Development retrospective</span></div><h2>Fire, Ore and Our First Smelting Recipes</h2></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Wood and stone were no longer enough. We wanted metal. And for that, we needed fire – preferably controlled fire. After all, we wanted to build a forge, not burn down the woodland world we had so painstakingly created.</p>
+<p>With the workbench, axe and pickaxe, we had laid the foundations for crafting in our previous post. Now we wanted to go a step further: the resources we found should become materials for crafting better tools and weapons later on.</p>
+<section class="entwicklung-vergleich"><h3>A stone with some rather special speckles</h3>
+<p>Our first candidate was copper. To distinguish an ore deposit from ordinary stone, we gave it its own model: dark rock with copper-coloured inclusions. After all, players should be able to tell which resources are hidden in their surroundings as they explore.</p>
+<p>We already had the right tool in the form of our pickaxe. Gathering still worked by pressing E. This time, however, the raw material was not supposed to be the end of the crafting chain. Ore was to become an ingot.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Dark copper ore model with shiny copper-coloured inclusions" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-16%20235114.png"/><figcaption>Our first copper ore – clearly distinguishable from ordinary stones.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>A furnace takes shape – without any fire, for now</h3>
+<p>We needed another crafting station to process our materials. And so our smelting furnace took shape from simple geometric forms: a round furnace body, an opening at the front and, later, a small chimney.</p>
+<p>The model was deliberately simple. The important thing was to have a recognisable station that could later be connected to our crafting system. A furnace without fire, however, is really just a rather unusual cupboard. We wanted to change that.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="First dark furnace body with a rectangular opening in Godot" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-21%20230354.png"/><figcaption>The first furnace design – still completely cold.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Where there's smoke, there ought to be fire</h3>
+<p>Now things became interesting. Using Godot's particle system, we began to bring the furnace to life. We started with the smoke: it needed to rise from the chimney rather than hover above it as a motionless object.</p>
+<p>Among other things, we experimented with the position and movement of the particle effect and the appearance of the individual particles. Our first clouds of smoke were rather angular. Still, our furnace finally had something that moved!</p>
+<p>Next came the fire in the opening of the furnace. Once again, we had to position and adjust the particles so the flames stayed inside. Our woodland world could breathe a sigh of relief.</p>
+<p>In the end, we had a little animated smelting furnace with a visible flame and rising smoke. For our test world at the time, it was a big step: an object we had made ourselves no longer felt static.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Particle settings at the furnace chimney" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-21%20234241.png"/><figcaption>The first work on the smoke particle system.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Angular grey smoke particles rising from the chimney" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-21%20234854.png"/><figcaption>Our first clouds of smoke – still very geometric, but they move.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Smelting furnace in the Godot editor with the particle emitter selected" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-22%20183302.png"/><figcaption>Adjusting the position and orientation of the effect.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Yellow-orange particles in the front opening of the furnace" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-22%20203425.png"/><figcaption>The furnace gets its first flames.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Finished furnace with orange flames and grey smoke" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-22%20205310.png"/><figcaption>Fire and smoke together: our furnace takes its final place in the test world.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Four metals, four recipes</h3>
+<p>A lovely burning furnace alone would not produce a single ingot, however. It needed its own menu. Just as with the workbench, we wanted to see which materials were required and what they would produce.</p>
+<p>We began with a single recipe card for copper, then expanded the interface to four recipes: copper, iron, silver and gold. Each card received a suitable icon, the required materials and a smelt button.</p>
+<p>The recipe designs at the time called for two units of ore and one hardwood to produce an ingot. Hardwood had gained another purpose: it was not only an additional resource, but also fuel for metalworking.</p>
+<p>Naturally, for a little while all four recipe cards looked suspiciously like copper. When building the interface, it was easier to duplicate one card first and then adapt the contents. Four lots of copper would have made for a rather monotonous selection.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="First furnace menu design with a single copper recipe card" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-23%20192040.png"/><figcaption>A single recipe card forms the basis of the new interface.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Four recipe cards initially using identical copper icons" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-23%20192552.png"/><figcaption>Duplicating the recipe cards – the different metals will follow.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Furnace menu with four labelled recipes for copper, iron, silver and gold" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-23%20194306.png"/><figcaption>The four recipes get their own names and, gradually, suitable icons.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>From the recipe window back into the woodland world</h3>
+<p>Now the individual parts had to come together: resources in the inventory, an interactive furnace and the recipe interface. We could open the menu within the game world and carry out our first experiments with metalworking.</p>
+<p>It was particularly satisfying to see copper ingots in the inventory afterwards, alongside ore and wood. That was precisely why we had built the earlier systems: explore, gather, process materials and create something new from them.</p>
+<p>Not all metals were part of a fully developed progression system at this stage. The four recipes were nevertheless an important starting point for how crafting should work in the future.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Open furnace menu in the woodland world with four metal recipes" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-23%20222158.png"/><figcaption>The recipe interface in the middle of our woodland world for the first time.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Open inventory containing tools and copper ingots" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-23%20223650.png"/><figcaption>The first results of metalworking appear in the inventory.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Inventory with tools, wood, ore and copper ingots beside the furnace" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-23%20232928.png"/><figcaption>From raw material to ingot – the different materials are displayed together.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Later test of the furnace interface with four recipe cards and resource displays" decoding="async" loading="lazy" src="../images/devblog/04/Screenshot%202026-09-26%20015429.png"/><figcaption>Another test of the recipe interface a few days later.</figcaption></figure></div>
+</section>
+<section class="entwicklung-vergleich"><h3>Our smelting furnace in action</h3>
+<p>The images show the individual stages of development, but fire and smoke naturally look much better in motion. So this time, our development diary includes its very first little video.</p>
+<figure class="vergleich-bild"><video class="devblog-video" controls="" playsinline="" poster="../images/devblog/04/Screenshot%202026-09-22%20205310.png" preload="none"><source src="../images/devblog/04/Bildschirmaufnahme%202026-12-08%20141828.mp4" type="video/mp4"/>Your browser does not support this video. <a href="../images/devblog/04/Bildschirmaufnahme%202026-12-08%20141828.mp4">Open video</a>.</video><figcaption>Fire and smoke in motion – a retrospective recording from our old Godot project, made on 8 December 2026.</figcaption></figure>
+<p>Our little furnace had become an important building block for the next crafting possibilities. But whilst we were busy with ores and ingots, our woodland world was slowly becoming too small.</p>
+<p><strong>In the next Dev Blog:</strong> we expand the world and venture into our first dungeon. After all, all those adventures have to take place somewhere.</p>
+</section>
+</div></details>
+<details class="devblog-beitrag" id="devlog-03">
+<summary><div class="dev-meta"><span>Dev Blog #3</span><span>September 2026 · Development retrospective</span></div><h2>Our First Steps into Crafting</h2></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Now that gathering and our first quests worked, we finally wanted to make something from our resources. And along the way, our woodland world gained its first little prickly resident.</p>
+<section class="entwicklung-vergleich"><h3>The inventory gets a new look</h3>
+<p>In the previous post we had already put together our first inventory. Now the items needed to be visually distinguishable. A potion, a ring and an axe served as our first test items.</p>
+<p>How big should an item icon be? Well, on our first attempt, the axe and ring seemed to take up half the game window. After a few adjustments, the icons finally fitted into their intended slots.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Inventory interface with several slots in the Godot editor" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-12%20200400.png"/><figcaption>Preparing the inventory slots.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Oversized item icons in the game" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-12%20225503.png"/><figcaption>A slight discrepancy in size – the icons need to shrink a little.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Inventory with a potion, ring and axe" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-12%20225657.png"/><figcaption>The items now fit into their slots.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>A prickly woodland resident</h3>
+<p>Amid all the technical work, we also wanted to bring a little life to the forest. Our little hedgehog emerged from simple shapes: first the body and snout, then eyes, legs and, of course, the spines.</p>
+<p>Eventually, he was allowed to move into our woodland world. At first he was simply part of the scenery – a little resident offering a glimpse of how the world might feel one day.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="First shapes of the hedgehog model" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-13%20001720.png"/><figcaption>The hedgehog begins with a few simple shapes.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Hedgehog model with spines in the editor" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-13%20142259.png"/><figcaption>The spines are added.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Finished stylised hedgehog" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-13%20160825.png"/><figcaption>Our little woodland resident gets his face.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Hedgehog beside the player character in the woodland world" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-13%20161427.png"/><figcaption>His first outing into the game world.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>A workbench for our first tools</h3>
+<p>Until then, wood and stone had mainly been useful for our first gathering quest. Now we wanted to make something from them. So we created a workbench, first as a simple 3D model and then as an object in the woodland world.</p>
+<p>The user interface gained a new window too. Our first recipe was straightforward: three wood and two stone for an axe. We added buttons for crafting and closing the menu. This gave us our first concrete approach to a crafting system.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Workbench model during creation" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-13%20231530.png"/><figcaption>The workbench takes shape.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Workbench in the woodland scene" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-13%20235829.png"/><figcaption>The new crafting station finds its place.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Workbench menu with axe recipe and craft button" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-15%20221139.png"/><figcaption>Our first tool recipe: 3 wood + 2 stone.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>Not all wood is the same</h3>
+<p>With the axe, we could expand our resource mechanics. Hardwood became a separate resource alongside ordinary wood. This was the first appearance of the idea that better tools could unlock access to new materials.</p>
+<p>Gathering was deliberately simple at this stage: pressing E gathered the resource and added the yield directly to the inventory. The resources themselves reacted with animations; the player character did not yet have a dedicated harvesting animation.</p>
+<p>The quantity displays needed a little work too: the number was supposed to appear next to the wood, not the axe. Five axes from one little tree would have been rather excessive.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Player character in front of a hardwood tree with an interaction prompt" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-16%20001311.png"/><figcaption>A new tree for the next tier of resources.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Inventory test with an axe and wood icon" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-16%20183540.png"/><figcaption>The quantity is still assigned to the wrong item.</figcaption></figure>
+<figure class="vergleich-bild"><img alt="Inventory with an axe and five units of hardwood" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-16%20184721.png"/><figcaption>The corrected hardwood quantity display.</figcaption></figure>
+</div></section>
+<section class="entwicklung-vergleich"><h3>Gathering becomes crafting</h3>
+<p>By the end of this phase, we could already test crafting another tool: a pickaxe appeared in the inventory alongside the axe. Individual resources, recipes and tools were slowly forming a connected progression system.</p>
+<p>The next step was obvious: if we can make a pickaxe, we ought to have something to mine with it. In our next Dev Blog, we turn to ores, the smelting furnace and our first smelting recipes.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild"><img alt="Inventory with axe, wood and pickaxe at the workbench" decoding="async" loading="lazy" src="../images/devblog/03/Screenshot%202026-09-16%20224505.png"/><figcaption>The pickaxe has been crafted – on to the next step.</figcaption></figure>
+</div></section>
+</div>
+</details>
+<details class="devblog-beitrag" id="devlog-02">
+<summary><div class="dev-meta">
+<span>Dev Blog #2</span>
+<span>September 2026 · Development retrospective</span>
+</div><h2>Gathering, Inventory and Our First Quests</h2></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">Once our first little woodland world had taken shape and we could finally wander around it, the next question came rather quickly: what exactly does one do in this forest?</p>
+<p>Wandering between trees is surprisingly relaxing, but perhaps a little thin as a long-term game concept. So our woodland world needed something to do.</p>
+<p>And so began the phase in which our test world slowly started to become an actual game.</p>
+<section class="entwicklung-vergleich">
+<h3>A tree is no longer just a tree</h3>
+<p>At first, the trees simply stood there. They looked rather nice, provided shade – and that was about as far as their careers went.</p>
+<p>That was about to change. Our first resources were <strong>wood and stone</strong>. Trees could now actually be harvested for wood, and stones became interactive objects too.</p>
+<p>We did not want objects simply to vanish as soon as they were clicked. Trees yielded several units of wood, their crowns reacted to harvesting, and after a while the resources could respawn.</p>
+<p>Suddenly the world responded to the player's actions. A tree was finally more than mere decoration: it had become a resource supplier. We never did ask for its consent, though.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild">
+<img alt="Early woodland world with the first player character, a tree and simple resource objects" decoding="async" loading="lazy" src="../images/devblog/02/erste_schritte.png"/>
+<figcaption>Right at the beginning: the player, a tree and the first test objects.</figcaption>
+</figure>
+<figure class="vergleich-bild">
+<img alt="Early woodland world with coin, wood and stone displays" decoding="async" loading="lazy" src="../images/devblog/02/ressourcen_hud.png"/>
+<figcaption>Our first resource HUD, showing coins, wood and stone.</figcaption>
+</figure>
+</div>
+</section>
+<section class="entwicklung-vergleich">
+<h3>Now we have wood. But how much?</h3>
+<p>Our first resources immediately raised another question: how does the player know what they have collected?</p>
+<p>So our woodland world received its first proper HUD. Initially, it displayed only coins. Wood and stone soon followed.</p>
+<p>Suddenly we could see that gathering really worked. ‘I've just clicked on that stone’ turned into ‘<strong>I actually own a stone now.</strong>’</p>
+<p>Progress!</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild">
+<img alt="Player gathering stone with wood and stone counts visible in the HUD" decoding="async" loading="lazy" src="../images/devblog/02/stein_sammeln.png"/>
+<figcaption>Wood 3, stone 2 – the gathering system works.</figcaption>
+</figure>
+</div>
+</section>
+<section class="entwicklung-vergleich">
+<h3>Gathering alone is not enough</h3>
+<p>Once gathering worked, the next question soon arose: <strong>why am I collecting all this in the first place?</strong></p>
+<p>The answer was our first little quest system.</p>
+<p>Our first task was pleasantly straightforward: <strong>Collect 3 wood and 2 stone.</strong></p>
+<p>No ancient prophecy. No demon king. No saving the world.</p>
+<p>Three wood. Two stones. Even heroes have to start somewhere.</p>
+<p>The quest display received its own area in the HUD and could show current progress whilst gathering.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild">
+<img alt="HUD design with the first quest, Collect 3 wood and 2 stone" decoding="async" loading="lazy" src="../images/devblog/02/erste_quest.png"/>
+<figcaption>Our first gathering quest takes shape in the HUD.</figcaption>
+</figure>
+</div>
+</section>
+<section class="entwicklung-vergleich">
+<h3>Our first inventory</h3>
+<p>Next, we wanted the items we had gathered to be more than just numbers at the edge of the screen.</p>
+<p>And so our first inventory was born.</p>
+<p>It was very simple at first: a little window and a few slots. Yet even this early prototype laid an important foundation for the future game.</p>
+<p>Items should not just be stored somewhere as a number. The player should <strong>actually own them and be able to see them.</strong></p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild">
+<img alt="Early inventory layout with several empty slots" decoding="async" loading="lazy" src="../images/devblog/02/inventar_aufbau.png"/>
+<figcaption>The first inventory prototype: still empty, but the foundations are in place.</figcaption>
+</figure>
+<figure class="vergleich-bild">
+<img alt="Open inventory showing collected wood alongside quest progress" decoding="async" loading="lazy" src="../images/devblog/02/inventar_quest.png"/>
+<figcaption>Inventory and quests work together for the first time.</figcaption>
+</figure>
+</div>
+</section>
+<section class="entwicklung-vergleich">
+<h3>When several systems suddenly start talking to each other</h3>
+<p>The really exciting moment came afterwards.</p>
+<p>Gathering worked. The HUD worked. The inventory worked. And the quest system worked.</p>
+<p>Now they all had to be connected.</p>
+<p>The player gathered wood or stone, the resource count was updated, the inventory displayed the items and the active quest checked whether enough had been collected.</p>
+<p>And naturally, at some point during testing we collected three stones, even though only two were required.</p>
+<p>Gege was not even Gege yet – but apparently the rule already applied: <strong>always bring one extra stone. Better safe than sorry.</strong></p>
+</section>
+<section class="entwicklung-vergleich">
+<h3>Of course, we needed a proper quest board</h3>
+<p>A task permanently displayed on the screen was practical at first. In the long run, however, we did not want quests simply to appear out of nowhere.</p>
+<p>So we made a proper <strong>quest board</strong>.</p>
+<p>A simple button would have done the job, of course. But where would be the fun in that?</p>
+<p>The board received a wooden frame and several pinned notes, and was intended to become a central place for picking up new assignments.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild">
+<img alt="First 3D quest board with a wooden frame and three pinned quest notes" decoding="async" loading="lazy" src="../images/devblog/02/questbrett.png"/>
+<figcaption>Our first quest board – ready for future assignments.</figcaption>
+</figure>
+</div>
+</section>
+<section class="entwicklung-vergleich">
+<h3>Wood and stone slowly become a game</h3>
+<p>Looking back, wood, stone, a little inventory and a single quest were hardly enormous game systems.</p>
+<p>But this phase was tremendously important. For the first time, we had a proper gameplay loop:</p>
+<p><strong>Explore → find resources → gather → fill the inventory → complete a quest → make progress</strong></p>
+<p>And so our woodland world slowly found its purpose.</p>
+<p>Naturally, it was not long before more questions arose: what do we do with all this wood? Can we craft tools? Do we need different types of wood?</p>
+<p>And if we can already mine stone… <strong>why not copper as well?</strong></p>
+<p>That question led us straight into our next major phase of development.</p>
+<p><strong>In the next Dev Blog:</strong> crafting, the forge, new resources – and the moment when a little wood and stone suddenly became tools and blueprints.</p>
+</section>
+</div>
+</details>
+<details class="devblog-beitrag" id="devlog-01">
+<summary><div class="dev-meta">
+<span>Dev Blog #1</span>
+<span>September 2026 · Development retrospective</span>
+</div><h2>From an Empty Project to Our First Woodland World</h2></summary>
+<div class="devblog-inhalt">
+<p class="devblog-einleitung">How a simple Godot test scene gradually became the foundation of Gege's Little Adventures.</p>
+<h3>The beginnings of Gege's Little Adventures</h3>
+<p>There was no vast game world, no castle and no fully fledged hero at the beginning. The project started with the basic building blocks: a player character, a camera, a patch of ground and the question of how these few elements could gradually become a proper game.</p>
+<p>The first few days were largely spent laying the foundations in Godot, experimenting and learning a great deal along the way.</p>
+<h3>The first systems</h3>
+<p>More and more features were added step by step. The first important systems were:</p>
+<ul>
+<li>An explorable 3D world</li>
+<li>Player controls and camera</li>
+<li>A HUD for coins and resources</li>
+<li>An inventory</li>
+<li>Harvestable trees, stones and other resources</li>
+<li>Resource respawning</li>
+<li>Early vegetation and a lake</li>
+<li>Interactions within the game world</li>
+</ul>
+<p>For the first time, it felt as though the project really could become a little game world of its own.</p>
+<section class="entwicklung-vergleich">
+<h3>The first visible progress</h3>
+<p>Even during this initial phase of development, a very simple test scene gradually became a small world we could explore.</p>
+<div class="vergleich-grid">
+<figure class="vergleich-bild">
+<img alt="Very early version of Gege’s Little Adventures with one tree and simple test objects" decoding="async" loading="lazy" src="../images/devblog/01/anfang.png"/>
+<figcaption>The first steps: one tree, simple test objects and plenty of empty space.</figcaption>
+</figure>
+<figure class="vergleich-bild">
+<img alt="Early version of Gege’s Little Adventures with several trees, terrain and a player character" decoding="async" loading="lazy" src="../images/devblog/01/zwischenstand.png"/>
+<figcaption>Before long, we had our first little woodland scene, complete with terrain, several trees and a player character.</figcaption>
+</figure>
+</div>
+</section>
+<h3>Not everything worked straight away</h3>
+<p>There were plenty of little problems, especially at the beginning. Collisions did not always behave as expected, objects had to be repositioned and some systems were revised several times.</p>
+<p>But these problems are part of development. With every bug we solved, the project became a little more organised and easier to understand.</p>
+<h3>Our first major breakthrough</h3>
+<p>An important milestone came when resources could not only be collected but would also reappear in the world after a certain amount of time.</p>
+<p>The world was no longer just a static test scene. Soon afterwards came the first ideas for quests, crafting, new materials and further regions.</p>
+<h3>Crafting, building and a place to call home</h3>
+<p>The crafting and building systems are intended to be a particularly important part of Gege's Little Adventures.</p>
+<p>Players should do more than simply collect resources. Materials are intended to form the basis of many craftable items, including tools, weapons, equipment, furniture, decorations and much more.</p>
+<p>Building a home should also evolve as the player progresses. At first, for example, simple wooden buildings should be possible. Later, sturdier stone structures and further building tiers using different ores and materials are planned.</p>
+<p>That way, the player's own base should visibly evolve too. Exploring new areas and discovering better resources should unlock new opportunities to build, craft and decorate.</p>
+<h3>What we hope it will become</h3>
+<p>Gege's Little Adventures is intended to become a fantasy world in which Gege explores different regions, gathers resources, completes quests, obtains new equipment and unlocks ever more possibilities.</p>
+<p>The interplay between exploring, gathering, crafting, building, upgrading and decorating is intended to be an important part of the game.</p>
+<p>The world is far from finished – and that is precisely why this development diary exists.</p>
+</div>
+</details>
+</main>
+<footer>
+<p>© 2026 Gege's Little Adventures</p>
+<a href="../impressum.html">Legal Notice (German)</a>
+<a href="../datenschutz.html">Privacy Policy (German)</a>
+</footer>
+<dialog aria-label="Image viewer" class="bild-dialog" id="bild-dialog">
+<button aria-label="Close image viewer" class="bild-schliessen" type="button">✕</button>
+<div class="bild-steuerung"><button aria-label="Previous image" id="bild-zurueck" type="button">❮</button><img alt="" id="bild-gross"/><button aria-label="Next image" id="bild-weiter" type="button">❯</button></div>
+<p aria-live="polite" id="bild-beschriftung"></p>
+</dialog>
+<script defer="" src="../devblog.js"></script>
+<script>
+      if (location.protocol === "file:") {
+        document.querySelectorAll('a[href="./"], a[href^="./#"]').forEach(function (link) {
+          link.setAttribute("href", "index.html" + link.getAttribute("href").slice(2));
+        });
+      }
+    </script>
+</body>
+</html>

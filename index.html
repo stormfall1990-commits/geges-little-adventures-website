@@ -10,6 +10,9 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="canonical" href="https://gegeslittleadventures.de/">
+    <link rel="alternate" hreflang="de" href="https://gegeslittleadventures.de/">
+    <link rel="alternate" hreflang="en" href="https://gegeslittleadventures.de/en/">
+    <link rel="alternate" hreflang="x-default" href="https://gegeslittleadventures.de/">
 
     <meta
         name="description"
@@ -19,6 +22,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:site_name" content="Gege's Little Adventures">
 
 <meta
@@ -75,7 +79,7 @@
       "@id": "https://gegeslittleadventures.de/#website",
       "url": "https://gegeslittleadventures.de/",
       "name": "Gege's Little Adventures",
-      "inLanguage": "de"
+      "inLanguage": ["de", "en"]
     },
     {
       "@type": "WebPage",
@@ -115,6 +119,9 @@
             <a href="#gege">Gege</a>
             <a href="#dev-diary">Dev Blog</a>
             <a href="#galerie">Galerie</a>
+            <span class="language-switch" role="group" aria-label="Sprache auswählen">
+                <span class="language-current" lang="de" aria-current="true">DE</span><span aria-hidden="true">|</span><a href="en/" lang="en" hreflang="en" aria-label="English" data-language-link>EN</a>
+            </span>
         </nav>
     </header>
 
@@ -337,6 +344,7 @@
   <p id="bild-beschriftung" aria-live="polite"></p>
 </dialog>
 <script src="galerie.js" defer></script>
+<script src="language.js" defer></script>
 </body>
 
 </html>

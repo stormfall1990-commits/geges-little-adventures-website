@@ -21,7 +21,7 @@ if (dialog && typeof dialog.showModal === "function") {
   document.querySelectorAll(".devblog-beitrag figure img, .galerie-gruppe figure img").forEach(img => {
     const button = document.createElement("button");
     button.type = "button"; button.className = "bild-zoom";
-    button.setAttribute("aria-label", "Bild vergrößern: " + img.alt);
+    button.setAttribute("aria-label", (document.documentElement.lang.startsWith("en") ? "Enlarge image: " : "Bild vergrößern: ") + img.alt);
     img.before(button); button.append(img);
     button.addEventListener("click", () => {
       gallery = Array.from(img.closest(".devblog-beitrag, .galerie-gruppe").querySelectorAll("figure img"));
@@ -37,3 +37,36 @@ if (dialog && typeof dialog.showModal === "function") {
 function openTarget() { const target = document.getElementById(location.hash.slice(1)); if (target?.matches("details")) { target.open = true; target.scrollIntoView(); } }
 window.addEventListener("hashchange", openTarget); openTarget();
 document.querySelectorAll(".devblog-beitrag").forEach(post => post.addEventListener("toggle", () => { if (!post.open) post.querySelectorAll("video").forEach(video => video.pause()); }));
+
+// Keep the currently opened post when changing language.
+(() => {
+  const link = document.querySelector("[data-blog-language-link]");
+  if (!link) return;
+  const base = link.getAttribute("href");
+  const posts = [...document.querySelectorAll("details.devblog-beitrag")];
+  let active = posts.find(post => post.open && "#" + post.id === location.hash) || null;
+  const update = () => {
+    const opened = posts.filter(post => post.open);
+    const marker = (document.querySelector("header")?.getBoundingClientRect().bottom || 0) + 32;
+    const visible = opened.find(post => {
+      const rect = post.getBoundingClientRect();
+      return rect.top <= marker && rect.bottom > marker;
+    });
+    const current = visible || (active?.open ? active : opened.find(post => {
+      const rect = post.getBoundingClientRect();
+      return rect.bottom > marker && rect.top < window.innerHeight;
+    })) || opened[0];
+    link.setAttribute("href", base + (current ? "#" + current.id : ""));
+  };
+  posts.forEach(post => post.addEventListener("toggle", () => {
+    if (post.open) active = post;
+    else if (active === post) active = null;
+    update();
+  }));
+  window.addEventListener("hashchange", () => { active = posts.find(post => "#" + post.id === location.hash && post.open) || null; update(); });
+  window.addEventListener("scroll", update, {passive: true});
+  window.addEventListener("resize", update);
+  link.addEventListener("focus", update);
+  link.addEventListener("click", update);
+  update();
+})();
