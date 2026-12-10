@@ -21,18 +21,18 @@
 
     <header>
 
-        <h1>
-            <a href="index.html" class="logo-link">
+        <p class="site-brand">
+            <a href="./" class="logo-link">
                 Gege's Little Adventures
             </a>
-        </h1>
+        </p>
 
         <nav>
-            <a href="index.html">Start</a>
-            <a href="index.html#spiel">Das Spiel</a>
-            <a href="index.html#gege">Gege</a>
+            <a href="./">Start</a>
+            <a href="./#spiel">Das Spiel</a>
+            <a href="./#gege">Gege</a>
             <a href="devblog.html">Dev Blog</a>
-            <a href="index.html#galerie">Galerie</a>
+            <a href="./#galerie">Galerie</a>
         </nav>
 
     </header>
@@ -44,9 +44,9 @@
 
             <p class="bereich-label">Rechtliche Informationen</p>
 
-            <h2>Impressum</h2>
+            <h1>Impressum</h1>
 
-            <h3>Angaben gemäß § 5 DDG</h3>
+            <h2>Angaben gemäß § 5 DDG</h2>
 
             <p>
                 Aileen Deutges-Sczesny<br>
@@ -55,7 +55,7 @@
                 Deutschland
             </p>
 
-            <h3>Kontakt</h3>
+            <h2>Kontakt</h2>
 
             <p>
                 E-Mail:
@@ -64,7 +64,7 @@
                 </a>
             </p>
 
-            <h3>Verantwortlich für den Inhalt</h3>
+            <h2>Verantwortlich für den Inhalt</h2>
 
             <p>
                 Aileen Deutges-Sczesny<br>
@@ -72,7 +72,7 @@
                 21465 Wentorf
             </p>
 
-            <h3>Hinweis zur Website</h3>
+            <h2>Hinweis zur Website</h2>
 
             <p>
                 Diese Website informiert über die Entwicklung des Spiels
@@ -94,6 +94,13 @@
 
     </footer>
 
+    <script>
+      if (location.protocol === "file:") {
+        document.querySelectorAll('a[href="./"], a[href^="./#"]').forEach(function (link) {
+          link.setAttribute("href", "index.html" + link.getAttribute("href").slice(2));
+        });
+      }
+    </script>
 </body>
 
 </html>

@@ -21,18 +21,18 @@
 
     <header>
 
-        <h1>
-            <a href="index.html" class="logo-link">
+        <p class="site-brand">
+            <a href="./" class="logo-link">
                 Gege's Little Adventures
             </a>
-        </h1>
+        </p>
 
         <nav>
-            <a href="index.html">Start</a>
-            <a href="index.html#spiel">Das Spiel</a>
-            <a href="index.html#gege">Gege</a>
+            <a href="./">Start</a>
+            <a href="./#spiel">Das Spiel</a>
+            <a href="./#gege">Gege</a>
             <a href="devblog.html">Dev Blog</a>
-            <a href="index.html#galerie">Galerie</a>
+            <a href="./#galerie">Galerie</a>
         </nav>
 
     </header>
@@ -44,10 +44,10 @@
 
             <p class="bereich-label">Rechtliche Informationen</p>
 
-            <h2>Datenschutzerklärung</h2>
+            <h1>Datenschutzerklärung</h1>
 
 
-            <h3>1. Verantwortliche Stelle</h3>
+            <h2>1. Verantwortliche Stelle</h2>
 
             <p>
                 Verantwortlich für die Datenverarbeitung auf dieser Website ist:
@@ -68,7 +68,7 @@
             </p>
 
 
-            <h3>2. Allgemeine Hinweise</h3>
+            <h2>2. Allgemeine Hinweise</h2>
 
             <p>
                 Der Schutz personenbezogener Daten ist uns wichtig.
@@ -83,7 +83,7 @@
             </p>
 
 
-            <h3>3. Hosting über GitHub Pages</h3>
+            <h2>3. Hosting über GitHub Pages</h2>
 
             <p>
                 Diese Website wird über GitHub Pages bereitgestellt.
@@ -103,7 +103,7 @@
             </p>
 
 
-            <h3>4. Kontaktaufnahme per E-Mail</h3>
+            <h2>4. Kontaktaufnahme per E-Mail</h2>
 
             <p>
                 Wenn Sie uns per E-Mail kontaktieren, werden die von Ihnen
@@ -118,7 +118,7 @@
             </p>
 
 
-            <h3>5. Cookies und Tracking</h3>
+            <h2>5. Cookies und Tracking</h2>
 
             <p>
                 Diese Website verwendet derzeit keine eigenen Analyse- oder
@@ -133,7 +133,7 @@
             </p>
 
 
-            <h3>6. Ihre Rechte</h3>
+            <h2>6. Ihre Rechte</h2>
 
             <p>
                 Betroffene Personen haben im Rahmen der gesetzlichen
@@ -148,7 +148,7 @@
             </p>
 
 
-            <h3>7. Aktualität dieser Datenschutzerklärung</h3>
+            <h2>7. Aktualität dieser Datenschutzerklärung</h2>
 
             <p>
                 Diese Datenschutzerklärung wird angepasst, wenn sich die
@@ -174,6 +174,13 @@
 
     </footer>
 
+    <script>
+      if (location.protocol === "file:") {
+        document.querySelectorAll('a[href="./"], a[href^="./#"]').forEach(function (link) {
+          link.setAttribute("href", "index.html" + link.getAttribute("href").slice(2));
+        });
+      }
+    </script>
 </body>
 
 </html>

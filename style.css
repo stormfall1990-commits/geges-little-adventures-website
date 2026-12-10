@@ -57,7 +57,8 @@ header {
     gap: 30px;
 }
 
-header h1 {
+header .site-brand {
+    font-weight: bold;
     margin: 0;
     color: var(--gruen-hell);
     font-size: 1.8rem;
@@ -122,7 +123,7 @@ section {
     border-bottom: 1px solid var(--linie);
 }
 
-section h2 {
+section h2, .devblog-kopf h1 {
     margin-top: 0;
     color: var(--gruen-hell);
     font-size: 2rem;
@@ -179,7 +180,7 @@ section p {
     letter-spacing: 0.5px;
 }
 
-#start h2 {
+#start h1 {
     margin-bottom: 20px;
     font-size: clamp(3rem, 7vw, 5.2rem);
     line-height: 1.05;
@@ -503,14 +504,14 @@ footer a:hover {
     padding: 70px 0;
 }
 
-.recht-inhalt h2 {
+.recht-inhalt h1 {
     margin-top: 10px;
     margin-bottom: 35px;
     color: var(--text);
     font-size: clamp(2.4rem, 5vw, 4rem);
 }
 
-.recht-inhalt h3 {
+.recht-inhalt h2 {
     margin-top: 40px;
     margin-bottom: 12px;
     color: var(--gruen-hell);
@@ -549,7 +550,7 @@ footer a:hover {
     align-items: flex-start;
 }
 
-.fehler-inhalt h2 {
+.fehler-inhalt h1 {
     margin: 10px 0 20px;
     color: var(--text);
     font-size: clamp(2.8rem, 7vw, 5rem);
@@ -582,7 +583,7 @@ footer a:hover {
     gap: 14px;
 }
 
-    header h1 {
+    header .site-brand {
         font-size: 1.6rem;
     }
 
@@ -604,7 +605,7 @@ footer a:hover {
     background-position: 62% center;
 }
 
-#start h2 {
+#start h1 {
     font-size: 2.7rem;
 }
 
@@ -677,7 +678,7 @@ html { scroll-padding-top: 110px; }
 .devblog-beitrag summary::after { content: '+'; position: absolute; right: 24px; top: 50%; transform: translateY(-50%); color: var(--gruen-hell); font-size: 2rem; }
 .devblog-beitrag[open] summary::after { content: '−'; }
 .devblog-beitrag summary:hover { background: rgba(79,125,87,.12); }
-.devblog-beitrag summary h3 { margin: 0; font-size: clamp(1.2rem, 3vw, 1.7rem); color: var(--text); }
+.devblog-beitrag summary h2 { margin: 0; font-size: clamp(1.2rem, 3vw, 1.7rem); color: var(--text); }
 .devblog-beitrag summary .dev-meta { margin-bottom: 6px; }
 .devblog-inhalt { border-top: 1px solid var(--linie); padding: 28px; }
 .devblog-inhalt p, .devblog-inhalt li { color: var(--text-grau); }
@@ -694,7 +695,7 @@ html { scroll-padding-top: 110px; }
 #bild-gross { width: 100%; max-height: 72vh; object-fit: contain; }
 #bild-beschriftung { text-align:center; }
 .devblog-video { display:block; width:100%; max-height:70vh; background:#000; border-radius:12px; }
-@media (max-width: 700px) { header h1 { white-space: normal; } html { scroll-padding-top: 180px; } .devblog-inhalt { padding: 18px; } .devblog-beitrag summary { padding: 18px 48px 18px 18px; } .bild-dialog { padding:8px; } }
+@media (max-width: 700px) { header .site-brand { white-space: normal; } html { scroll-padding-top: 180px; } .devblog-inhalt { padding: 18px; } .devblog-beitrag summary { padding: 18px 48px 18px 18px; } .bild-dialog { padding:8px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 
@@ -703,7 +704,7 @@ html { scroll-padding-top: 110px; }
 .hero-bild { position: absolute; inset: 0 0 0 auto; width: 83%; height: 100%; object-fit: cover; object-position: center; z-index: -2; }
 #start::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, #0f1712 0%, rgba(15,23,18,.97) 16%, rgba(15,23,18,.90) 33%, rgba(15,23,18,.45) 49%, rgba(15,23,18,.09) 66%, rgba(15,23,18,.04) 100%); }
 .hero-inhalt { width: 52%; max-width: 550px; padding: 24px 0 44px; }
-#start h2 { font-size: clamp(2.6rem, 5.5vw, 4.65rem); margin: 0 0 22px; overflow-wrap: anywhere; }
+#start h1 { font-size: clamp(2.6rem, 5.5vw, 4.65rem); margin: 0 0 22px; overflow-wrap: anywhere; }
 .hero-text { font-size: 1.12rem; color: var(--text); max-width: 440px; }
 .hero-buttons { gap: 12px; }
 .hero-buttons .button { padding: 12px 16px; }
@@ -728,7 +729,7 @@ html { scroll-padding-top: 110px; }
     .hero-bild { position: static; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; z-index: auto; }
     #start::before { display: none; }
     .hero-inhalt { width: 100%; max-width: none; padding: 24px; }
-    #start h2 { font-size: clamp(2rem, 6vw, 3.4rem); }
+    #start h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
     .hero-bildhinweis { position: static; align-self: flex-start; margin: 0 24px 16px; padding: 0; background: none; color: var(--text-grau); }
     .hero-buttons { margin-top: 20px; }
     .hero-text { max-width: none; }
@@ -736,11 +737,14 @@ html { scroll-padding-top: 110px; }
 }
 @media (max-width: 700px) {
     .spiel-grid, .galerie-unity, .galerie-godot { grid-template-columns: 1fr; }
-    #start h2 { font-size: clamp(1.9rem, 8.5vw, 2.7rem); }
+    #start h1 { font-size: clamp(1.9rem, 8.5vw, 2.7rem); }
     .hero-inhalt { padding: 22px; }
     .hero-bildhinweis { margin-left: 22px; }
     #spiel, #gege, #dev-diary, #galerie { padding: clamp(16px, 5vw, 28px); }
     .info-karte { padding: 20px; }
-    header h1 { font-size: clamp(1.2rem, 6vw, 1.6rem); }
+    header .site-brand { font-size: clamp(1.2rem, 6vw, 1.6rem); }
     nav { gap: 10px 14px; }
 }
+
+/* Semantische Hauptüberschriften, ohne Layoutänderung */
+.recht-inhalt h1, .fehler-inhalt h1 { margin-inline: 0; }
