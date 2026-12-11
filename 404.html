@@ -1,70 +1,79 @@
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Seite nicht gefunden | Gege's Little Adventures</title>
-
-    <link rel="stylesheet" href="/style.css">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-
     <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="/style.css" id="error-style">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" id="error-icon">
+    <script>
+        // Absolute paths work for any missing URL on GitHub Pages; relative paths for local file previews.
+        if (location.protocol === 'file:') {
+            document.getElementById('error-style').href = 'style.css';
+            document.getElementById('error-icon').href = 'favicon.svg';
+        }
+    </script>
+    <style>
+        .fehler-inhalt .error-number { font-size: clamp(5rem, 15vw, 9rem); font-weight: 700; line-height: 1; color: var(--gruen-hell); margin: 12px 0; }
+        .fehler-inhalt { padding-block: 48px; }
+        .fehler-inhalt h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    </style>
 </head>
-
 <body>
-
     <header>
-
-        <p class="site-brand">
-            <a href="/" class="logo-link">
-                Gege's Little Adventures
-            </a>
-        </p>
-
+        <p class="site-brand"><a href="/" data-de-href="/" data-en-href="/en/" class="logo-link">Gege's Little Adventures</a></p>
         <nav>
-            <a href="/">Start</a>
-            <a href="/#spiel">Das Spiel</a>
-            <a href="/#gege">Gege</a>
-            <a href="/devblog.html">Dev Blog</a>
-            <a href="/#galerie">Galerie</a>
+            <a href="/" data-de-href="/" data-en-href="/en/" data-en="Home">Start</a>
+            <a href="/#spiel" data-de-href="/#spiel" data-en-href="/en/#spiel" data-en="The Game">Das Spiel</a>
+            <a href="/#gege" data-de-href="/#gege" data-en-href="/en/#gege">Gege</a>
+            <a href="/devblog.html" data-de-href="/devblog.html" data-en-href="/en/devblog.html">Dev Blog</a>
+            <a href="/#galerie" data-de-href="/#galerie" data-en-href="/en/#galerie" data-en="Gallery">Galerie</a>
+            <span class="language-switch" role="group" aria-label="Sprache auswählen" id="error-language">
+                <a href="?lang=de" lang="de" aria-label="Deutsch" id="error-de" aria-current="true" class="language-current">DE</a><span aria-hidden="true">|</span><a href="?lang=en" lang="en" aria-label="English" id="error-en">EN</a>
+            </span>
         </nav>
-
     </header>
-
-
     <main class="fehler-seite">
-
         <section class="fehler-inhalt">
-
-            <p class="bereich-label">Fehler 404</p>
-
-            <h1>Gege hat sich verlaufen.</h1>
-
-            <p>
-                Diese Ecke der Welt wurde noch nicht entdeckt.
-                Vielleicht führt der nächste Weg wieder zurück zur Waldwelt.
-            </p>
-
-            <a href="/" class="button button-haupt">
-    Zurück zur Waldwelt
-</a>
-
+            <p class="bereich-label" data-en="A little detour">Ein kleiner Umweg</p>
+            <p class="error-number" aria-hidden="true">404</p>
+            <h1 data-en="Even a brave ninja can lose his way.">Auch ein mutiger Ninja kann sich mal verirren.</h1>
+            <p data-en="It seems you've wandered off the beaten path. The page you're looking for may have moved, disappeared or ventured into an unexplored dungeon.">Anscheinend bist du vom Weg abgekommen. Die gesuchte Seite ist vielleicht umgezogen, verschwunden oder in einen unerforschten Dungeon aufgebrochen.</p>
+            <a href="/" data-de-href="/" data-en-href="/en/" data-en="Back to the adventure" class="button button-haupt">Zurück ins Abenteuer</a>
         </section>
-
     </main>
-
-
     <footer>
-
         <p>© 2026 Gege's Little Adventures</p>
-
-        <a href="/impressum.html">Impressum</a>
-        <a href="/datenschutz.html">Datenschutz</a>
-
+        <a href="/impressum.html" data-de-href="/impressum.html" data-en-href="/en/legal-notice.html" data-en="Legal Notice">Impressum</a>
+        <a href="/datenschutz.html" data-de-href="/datenschutz.html" data-en-href="/en/privacy-policy.html" data-en="Privacy Policy">Datenschutz</a>
     </footer>
-
+    <script>
+        (() => {
+            const requested = new URLSearchParams(location.search).get('lang');
+            const en = requested === 'en' || (requested !== 'de' && /^\/en(?:\/|$)/.test(location.pathname));
+            document.documentElement.lang = en ? 'en' : 'de';
+            document.title = (en ? 'Page not found' : 'Seite nicht gefunden') + " | Gege's Little Adventures";
+            if (en) document.querySelectorAll('[data-en]').forEach(el => { el.textContent = el.dataset.en; });
+            document.querySelectorAll('[data-de-href]').forEach(el => {
+                let href = en ? el.dataset.enHref : el.dataset.deHref;
+                if (location.protocol === 'file:') {
+                    href = href.slice(1).replace(/^((?:en\/)?)($|#)/, '$1index.html$2');
+                }
+                el.setAttribute('href', href);
+            });
+            document.getElementById('error-language').setAttribute('aria-label', en ? 'Choose language' : 'Sprache auswählen');
+            ['de','en'].forEach(lang => {
+                const link = document.getElementById('error-' + lang);
+                const active = lang === (en ? 'en' : 'de');
+                link.classList.toggle('language-current', active);
+                if (active) link.setAttribute('aria-current', 'true');
+                else link.removeAttribute('aria-current');
+                const params = new URLSearchParams(location.search);
+                params.set('lang', lang);
+                link.href = '?' + params.toString();
+            });
+        })();
+    </script>
 </body>
-
 </html>
